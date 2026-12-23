@@ -40,6 +40,12 @@
 
 const posts = [
     {
+        titel: "Paul wird echt: der erste Druck (Video)",
+        datum: "2026-12-23",
+        teaser: "Vom KI-Agenten über Comic und Film zur Figur: Paul kommt zum ersten Mal aus dem 3D-Drucker.",
+        url: "blog/paul-erster-druck.html"
+    },
+    {
         titel: "Was ist Zukunftsforschung? (Video)",
         datum: "2026-11-14",
         teaser: "Methoden, Grenzen und die Rolle von KI – in knapp sechs Minuten erklärt, mit Transkript.",

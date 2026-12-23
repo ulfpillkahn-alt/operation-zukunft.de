@@ -71,7 +71,11 @@
   <!-- Blogbeitraege (lastmod = Publikationsdatum aus posts.js) -->
   <url>
     <loc>https://operation-zukunft.de/blog/</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://operation-zukunft.de/blog/paul-erster-druck.html</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://operation-zukunft.de/blog/szenarien-als-film.html</loc>

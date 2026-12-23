@@ -58,7 +58,7 @@ FUSS = """<footer>
     <p class="footer-copy">© 2026 Prof. Dr. Ulf Pillkahn · Operation Zukunft</p>
 </footer>"""
 
-def seite(title, desc, inhalt):
+def seite(title, desc, inhalt, stil=""):
     e = lambda t: html.escape(t, quote=True)
     return f"""<!DOCTYPE html>
 <html lang="de">
@@ -69,7 +69,7 @@ def seite(title, desc, inhalt):
     <meta name="description" content="{e(desc)}">
     <meta name="robots" content="index, follow">
 
-{STIL}</head>
+{STIL.replace("    </style>", stil + "    </style>")}</head>
 <body>
 
 <div class="grid-bg"></div>
@@ -107,7 +107,7 @@ for a in ARTIKEL:
 
     <a href="./" class="back-link">← Alle Beiträge</a>
 </article>"""
-    schreib(P("blog", a["slug"] + ".html"), seite(a["title"], a["desc"], inhalt))
+    schreib(P("blog", a["slug"] + ".html"), seite(a["title"], a["desc"], inhalt, a.get("stil", "")))
 
 # 2. posts.js: neue Einträge vor die alten, vorhandene nicht doppeln
 pj = lies(P("posts.js"))

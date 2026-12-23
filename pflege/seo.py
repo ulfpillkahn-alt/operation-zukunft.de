@@ -155,6 +155,8 @@ CLUSTER_BILD = {"url": DOMAIN + "/videos/cluster-poster.jpg", "w": 1920, "h": 10
                 "alt": "Das Agenten-Cluster von Operation Zukunft"}
 FILM_BILD = {"url": DOMAIN + "/videos/szenariofilme/szenariofilm-poster.jpg", "w": 1920, "h": 1080,
              "alt": "Szenarien als Film"}
+PAUL_BILD = {"url": DOMAIN + "/videos/paul-erster-druck-vorschau.jpg", "w": 1280, "h": 720,
+             "alt": "Paul wird echt: die erste gedruckte Figur"}
 
 # ------------------------------------------------------------------ Seiten
 # title/desc None = bisherigen Wert aus der Datei behalten
@@ -213,6 +215,8 @@ SEITEN = [
      "title": None, "desc": None},
     {"datei": "blog/szenarien-als-film.html", "veroeffentlicht": "2026-11-12",
      "title": None, "desc": None},
+    {"datei": "blog/paul-erster-druck.html", "veroeffentlicht": "2026-12-23",
+     "title": None, "desc": None, "bild": PAUL_BILD},
 ]
 for s in SEITEN:
     if s["datei"].startswith("blog/"):
@@ -297,7 +301,7 @@ def graph(s, title, desc, url):
             "datePublished": s["veroeffentlicht"],
             "dateModified": s["veroeffentlicht"],
             "inLanguage": "de-DE",
-            "image": HERO["url"],
+            "image": s["bild"]["url"],
             "author": {"@id": PERSON_ID},
             "publisher": {"@id": ORG_ID},
         }

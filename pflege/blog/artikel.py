@@ -428,6 +428,78 @@ body="""
         Szenarien wirken erst, wenn sie verstanden werden. <strong>Der Film ist das Medium, das aus einer Analyse ein gemeinsames Bild der Zukunft macht.</strong> Wie das konkret aussieht, zeigen unsere <a href="../szenariofilme.html">Szenariofilme</a>.
     </p>
 """),
+
+# ---------------------------------------------------------------- Dezember
+dict(
+slug="paul-erster-druck",
+datum="2026-12-23", label="Dezember 2026",
+h1="Paul wird echt: der erste Druck",
+title="Paul wird echt: der erste Druck | Operation Zukunft",
+desc=("Vom KI-Agenten zur Figur: Paul kommt zum ersten Mal aus dem 3D-Drucker. "
+      "Der Film zum ersten Druck und warum der schwierige Teil erst jetzt beginnt."),
+kurz="Paul wird echt: der erste Druck (Video)",
+teaser="Vom KI-Agenten über Comic und Film zur Figur: Paul kommt zum ersten Mal aus dem 3D-Drucker.",
+cta=("Paul ist einer von fünf Agenten. Was die anderen vier tun, zeigt das Cluster:",
+     "../cluster.html", "Zum Agenten-Cluster →"),
+# Film (Hochformat) rechts, Pauls fünf Stationen links; auf dem Handy der Film zuerst
+stil="""        .paul-film { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 2.5rem; align-items: center; margin: 0 0 2.5rem; }
+        .paul-film figure { grid-column: 2; grid-row: 1; margin: 0; }
+        .paul-film video { width: 100%; height: auto; aspect-ratio: 9 / 16; background: #000; border-radius: 6px; border: 1px solid var(--border); display: block; }
+        .paul-film .stationen { grid-column: 1; grid-row: 1; list-style: none; margin: 0; }
+        .stationen li { border-left: 2px solid var(--border); padding: 0 0 1.5rem 1.3rem; margin: 0; line-height: 1.55; font-size: 1rem; }
+        .stationen li:last-child { padding-bottom: 0; }
+        .stationen .zeit { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; color: var(--text-secondary); letter-spacing: 0.08em; text-transform: uppercase; }
+        .stationen strong { display: block; font-family: 'Space Grotesk', sans-serif; font-size: 1.3rem; line-height: 1.35; }
+        .stationen .jetzt { border-left-color: var(--accent-cyan); }
+        .stationen .jetzt strong { color: var(--accent-cyan); }
+        @media (max-width: 720px) {
+            .paul-film { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+            .paul-film figure { grid-column: 1; width: 100%; max-width: 320px; margin: 0 auto; }
+            .paul-film .stationen { grid-row: 2; }
+        }
+""",
+body="""
+    <div class="paul-film">
+        <figure>
+            <video controls preload="none" playsinline width="720" height="1280" poster="../videos/paul-erster-druck-poster.jpg" aria-label="Film: Paul wird zum ersten Mal als Figur gedruckt">
+                <source src="../videos/paul-erster-druck.mp4" type="video/mp4">
+            </video>
+        </figure>
+        <ol class="stationen">
+            <li><span class="zeit">Februar 2026</span><strong>Agent</strong> Paul startet als Software auf einem Server.</li>
+            <li><span class="zeit">Mai 2026</span><strong>Comic</strong> Agent George macht ihn zur Comicfigur.</li>
+            <li><span class="zeit">Dezember 2026</span><strong>Film</strong> Aus den Comics werden Videos.</li>
+            <li class="jetzt"><span class="zeit">Jetzt</span><strong>Figur</strong> Der erste Paul zum Anfassen.</li>
+            <li><span class="zeit">2027</span><strong>Roboter</strong> Paul soll laufen lernen.</li>
+        </ol>
+    </div>
+
+    <p>
+        <strong>Paul gibt es jetzt zum Anfassen.</strong> Der Film zeigt, wie er zum ersten Mal als Figur aus dem 3D-Drucker kommt. Bis dahin bestand er aus Software, Zeichnungen und bewegten Bildern.
+    </p>
+
+    <h2>Vom Server auf den Schreibtisch</h2>
+
+    <p>
+        Angefangen hat Paul im Februar als KI-Agent auf einem Server. Er beobachtet Märkte und trifft eigene Anlageentscheidungen, im Wettbewerb mit mir. Im Mai bekam er ein Gesicht: George, ein anderer Agent aus dem <a href="../cluster.html">Cluster</a>, machte ihn zur Comicfigur. Im Dezember folgten die Videos. Nun steht die erste Figur vor mir, mit großem Kopf, runden Augen und erhobenem Zeigefinger.
+    </p>
+
+    <h2>Der schwierige Teil beginnt erst</h2>
+
+    <p>
+        Die Figur kann noch nichts. Sie steht auf ihrem Sockel, mehr nicht. 2027 soll daraus ein Roboter werden, der laufen kann. Der Robotikforscher Hans Moravec hat 1988 in <em>Mind Children</em> beschrieben, warum das der härtere Teil ist: Computer in Intelligenztests oder beim Damespiel auf das Niveau von Erwachsenen zu bringen, ist vergleichsweise leicht. Ihnen die Wahrnehmung und Beweglichkeit eines einjährigen Kindes zu geben, ist schwer.
+    </p>
+
+    <p>
+        Paul durchläuft genau diese Reihenfolge. <strong>Mit Anlageentscheidungen hat er angefangen, das Gehen kommt zuletzt.</strong>
+    </p>
+
+    <h2>Was das mit Foresight zu tun hat</h2>
+
+    <p>
+        Viele Szenarien handeln davon, dass KI den Bildschirm verlässt und in die physische Welt kommt. Wie schnell das geht und woran es hakt, lässt sich nachlesen. Oder man baut selbst einen Roboter und merkt es bei jedem Schritt. Ich mache beides und berichte hier, wie es mit Paul weitergeht.
+    </p>
+"""),
 ]
 
 # Video 19 („Was ist Zukunftsforschung?“) ist seit 20.11.2026 kein Blogartikel mehr,

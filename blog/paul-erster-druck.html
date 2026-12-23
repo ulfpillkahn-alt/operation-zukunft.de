@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paul wird echt: der erste Druck | Operation Zukunft</title>
+    <meta name="description" content="Vom KI-Agenten zur Figur: Paul kommt zum ersten Mal aus dem 3D-Drucker. Der Film zum ersten Druck und warum der schwierige Teil erst jetzt beginnt.">
+    <link rel="canonical" href="https://operation-zukunft.de/blog/paul-erster-druck.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Operation Zukunft">
+    <meta property="og:locale" content="de_DE">
+    <meta property="og:url" content="https://operation-zukunft.de/blog/paul-erster-druck.html">
+    <meta property="og:title" content="Paul wird echt: der erste Druck | Operation Zukunft">
+    <meta property="og:description" content="Vom KI-Agenten zur Figur: Paul kommt zum ersten Mal aus dem 3D-Drucker. Der Film zum ersten Druck und warum der schwierige Teil erst jetzt beginnt.">
+    <meta property="og:image" content="https://operation-zukunft.de/videos/paul-erster-druck-vorschau.jpg">
+    <meta property="og:image:width" content="1280">
+    <meta property="og:image:height" content="720">
+    <meta property="og:image:alt" content="Paul wird echt: die erste gedruckte Figur">
+    <meta property="article:published_time" content="2026-12-23">
+    <meta property="article:author" content="https://pillkahn.de/">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:creator" content="@Ulf_Pillkahn">
+    <meta name="twitter:title" content="Paul wird echt: der erste Druck | Operation Zukunft">
+    <meta name="twitter:description" content="Vom KI-Agenten zur Figur: Paul kommt zum ersten Mal aus dem 3D-Drucker. Der Film zum ersten Druck und warum der schwierige Teil erst jetzt beginnt.">
+    <meta name="twitter:image" content="https://operation-zukunft.de/videos/paul-erster-druck-vorschau.jpg">
+    <meta name="twitter:image:alt" content="Paul wird echt: die erste gedruckte Figur">
+    <meta name="robots" content="index, follow">
+
+    <link rel="stylesheet" href="../fonts/fonts.css?v=2026-11-12">
+
+    <style>
+        :root {
+            --bg-primary: #0a0e17;
+            --bg-secondary: #0f1520;
+            --bg-card: #141c2b;
+            --bg-card-hover: #1a2438;
+            --accent-cyan: #00d4ff;
+            --accent-cyan-dim: #00a3c7;
+            --accent-red: #ff3d5a;
+            --text-primary: #e8edf5;
+            --text-secondary: #8a95a8;
+            --text-dim: #5a6578;
+            --border: #1e2a3d;
+            --glow-cyan: rgba(0, 212, 255, 0.15);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        .grid-bg {
+            position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+            background-image: linear-gradient(var(--border) 1px, transparent 1px), linear-gradient(90deg, var(--border) 1px, transparent 1px);
+            background-size: 80px 80px; opacity: 0.15; pointer-events: none; z-index: 0;
+        }
+
+        nav {
+            position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+            padding: 1rem 2rem; background: rgba(10, 14, 23, 0.85);
+            backdrop-filter: blur(20px); border-bottom: 1px solid var(--border);
+            display: flex; justify-content: space-between; align-items: center;
+        }
+
+        .nav-logo {
+            font-family: 'Space Grotesk', sans-serif; font-weight: 700;
+            font-size: 1.1rem; color: var(--accent-cyan); text-decoration: none; letter-spacing: -0.02em;
+        }
+        .nav-logo span { color: var(--text-dim); font-weight: 400; }
+
+        .nav-links { display: flex; gap: 2rem; list-style: none; }
+        .nav-links a { color: var(--text-secondary); text-decoration: none; font-size: 0.9rem; font-weight: 500; transition: color 0.3s; }
+        .nav-links a:hover { color: var(--accent-cyan); }
+
+        .nav-toggle { display: none; background: none; border: none; color: var(--text-primary); font-size: 1.5rem; cursor: pointer; }
+
+        article {
+            position: relative; z-index: 1;
+            max-width: 780px; margin: 0 auto;
+            padding: 8rem 2rem 4rem;
+        }
+
+        .article-meta {
+            font-family: 'JetBrains Mono', monospace; font-size: 0.75rem;
+            color: var(--text-dim); letter-spacing: 0.08em; text-transform: uppercase;
+            margin-bottom: 1rem;
+        }
+
+        .article-meta a { color: var(--accent-cyan); text-decoration: none; }
+        .article-meta a:hover { text-decoration: underline; }
+
+        article h1 {
+            font-family: 'Space Grotesk', sans-serif; font-size: clamp(1.8rem, 4vw, 2.6rem);
+            font-weight: 700; line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 2rem;
+        }
+
+        article h2 {
+            font-family: 'Space Grotesk', sans-serif; font-size: 1.4rem;
+            font-weight: 600; margin: 2.5rem 0 1rem; color: var(--accent-cyan);
+            letter-spacing: -0.01em;
+        }
+
+        article h3 {
+            font-family: 'Space Grotesk', sans-serif; font-size: 1.15rem;
+            font-weight: 600; margin: 2rem 0 0.8rem; color: var(--text-primary);
+        }
+
+        article p {
+            color: var(--text-secondary); margin-bottom: 1.3rem; font-size: 1.05rem;
+        }
+
+        article strong { color: var(--text-primary); }
+        article em { color: var(--text-secondary); font-style: italic; }
+
+        article ul, article ol {
+            color: var(--text-secondary); margin: 0 0 1.5rem 1.5rem; font-size: 1.05rem;
+        }
+        article li { margin-bottom: 0.5rem; }
+
+        article blockquote {
+            border-left: 3px solid var(--accent-cyan);
+            padding: 1rem 1.5rem; margin: 1.5rem 0;
+            background: var(--bg-card); border-radius: 0 4px 4px 0;
+            font-style: italic; color: var(--text-secondary);
+        }
+
+        .article-table {
+            width: 100%; border-collapse: collapse; margin: 1.5rem 0;
+            font-size: 0.95rem;
+        }
+        .article-table th {
+            background: var(--bg-card); color: var(--accent-cyan);
+            font-family: 'Space Grotesk', sans-serif; font-weight: 600;
+            padding: 0.8rem 1rem; text-align: left; border-bottom: 2px solid var(--accent-cyan-dim);
+        }
+        .article-table td {
+            padding: 0.7rem 1rem; border-bottom: 1px solid var(--border); color: var(--text-secondary);
+        }
+        .article-table tr:hover td { background: var(--bg-card); }
+
+        .article-cta {
+            background: var(--bg-card); border: 1px solid var(--border);
+            border-radius: 6px; padding: 2rem; margin: 3rem 0; text-align: center;
+        }
+        .article-cta p { color: var(--text-secondary); margin-bottom: 1rem; }
+        .article-cta a {
+            display: inline-block; background: var(--accent-cyan); color: var(--bg-primary);
+            padding: 0.7rem 1.5rem; border-radius: 4px; text-decoration: none;
+            font-weight: 600; transition: all 0.3s;
+        }
+        .article-cta a:hover { background: #33ddff; box-shadow: 0 0 30px var(--glow-cyan); }
+
+        .back-link {
+            display: inline-block; margin-top: 2rem;
+            font-family: 'JetBrains Mono', monospace; font-size: 0.85rem;
+            color: var(--accent-cyan); text-decoration: none;
+            border-bottom: 1px solid var(--accent-cyan-dim); padding-bottom: 2px;
+        }
+        .back-link:hover { color: #33ddff; }
+
+        footer {
+            position: relative; z-index: 1; padding: 2rem;
+            border-top: 1px solid var(--border); text-align: center; background: var(--bg-primary);
+        }
+        .footer-links { display: flex; justify-content: center; gap: 2rem; margin-bottom: 1rem; flex-wrap: wrap; }
+        .footer-links a { color: var(--text-dim); text-decoration: none; font-size: 0.85rem; transition: color 0.3s; }
+        .footer-links a:hover { color: var(--accent-cyan); }
+        .footer-copy { font-size: 0.8rem; color: var(--text-dim); }
+
+        @media (max-width: 900px) {
+            .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0;
+                background: rgba(10, 14, 23, 0.95); backdrop-filter: blur(20px);
+                flex-direction: column; padding: 1.5rem 2rem; gap: 1rem; border-bottom: 1px solid var(--border); }
+            .nav-links.open { display: flex; }
+            .nav-toggle { display: block; }
+            .article-table { font-size: 0.8rem; }
+            .article-table th, .article-table td { padding: 0.5rem; }
+        }
+        article p a, article li a { color: var(--accent-cyan); text-decoration: none; border-bottom: 1px solid var(--accent-cyan-dim); }
+        article p a:hover, article li a:hover { color: #33ddff; }
+        .post-liste { list-style: none; margin: 0 !important; }
+        .post-liste li { border-bottom: 1px solid var(--border); padding: 1.4rem 0; margin: 0; }
+        .post-liste .datum { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; color: var(--text-dim); letter-spacing: 0.08em; text-transform: uppercase; }
+        .post-liste h2 { margin: 0.3rem 0 0.4rem; font-size: 1.25rem; }
+        .post-liste h2 a { color: var(--text-primary); text-decoration: none; }
+        .post-liste h2 a:hover { color: var(--accent-cyan); }
+        .post-liste p { margin: 0; font-size: 1rem; }
+        .video-player { margin: 0 0 2rem; }
+        .video-player video { width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 6px; border: 1px solid var(--border); display: block; }
+        .video-player figcaption { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; color: var(--text-dim); margin-top: 0.6rem; }
+        .kapitel { list-style: none; margin: 0 0 2rem !important; columns: 2; column-gap: 2rem; }
+        .kapitel li { margin: 0 0 0.4rem; break-inside: avoid; }
+        .kapitel a { border: 0 !important; }
+        .kapitel .zeit { font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; color: var(--text-dim); display: inline-block; width: 3.2rem; }
+        @media (max-width: 600px) { .kapitel { columns: 1; } }
+        .paul-film { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 2.5rem; align-items: center; margin: 0 0 2.5rem; }
+        .paul-film figure { grid-column: 2; grid-row: 1; margin: 0; }
+        .paul-film video { width: 100%; height: auto; aspect-ratio: 9 / 16; background: #000; border-radius: 6px; border: 1px solid var(--border); display: block; }
+        .paul-film .stationen { grid-column: 1; grid-row: 1; list-style: none; margin: 0; }
+        .stationen li { border-left: 2px solid var(--border); padding: 0 0 1.5rem 1.3rem; margin: 0; line-height: 1.55; font-size: 1rem; }
+        .stationen li:last-child { padding-bottom: 0; }
+        .stationen .zeit { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; color: var(--text-secondary); letter-spacing: 0.08em; text-transform: uppercase; }
+        .stationen strong { display: block; font-family: 'Space Grotesk', sans-serif; font-size: 1.3rem; line-height: 1.35; }
+        .stationen .jetzt { border-left-color: var(--accent-cyan); }
+        .stationen .jetzt strong { color: var(--accent-cyan); }
+        @media (max-width: 720px) {
+            .paul-film { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+            .paul-film figure { grid-column: 1; width: 100%; max-width: 320px; margin: 0 auto; }
+            .paul-film .stationen { grid-row: 2; }
+        }
+    </style>
+    <!-- Strukturdaten: generiert von pflege/seo.py nach dem Cluster-Standard -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://pillkahn.de/#person",
+          "name": "Ulf Pillkahn",
+          "honorificPrefix": "Prof. Dr.",
+          "url": "https://pillkahn.de/",
+          "worksFor": {
+            "@id": "https://operation-zukunft.de/#organization"
+          }
+        },
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://operation-zukunft.de/#organization",
+          "name": "Operation Zukunft",
+          "url": "https://operation-zukunft.de/",
+          "logo": "https://operation-zukunft.de/videos/hero-poster.jpg",
+          "image": "https://operation-zukunft.de/videos/hero-poster.jpg",
+          "description": "Beratung für Corporate Foresight, strategische Frühaufklärung und KI-gestützte Strategieentwicklung; Aufbau und Betrieb von KI-Agenten für Agentic und Continuous Foresight.",
+          "founder": {
+            "@id": "https://pillkahn.de/#person"
+          },
+          "email": "info@operation-zukunft.de",
+          "telephone": "+49 152 3619 1599",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Maxhofstraße 28",
+            "postalCode": "81475",
+            "addressLocality": "München",
+            "addressCountry": "DE"
+          },
+          "areaServed": [
+            "DE",
+            "AT",
+            "CH"
+          ],
+          "knowsAbout": [
+            "Corporate Foresight",
+            "Strategische Vorausschau",
+            "Strategische Frühaufklärung",
+            "KI-Frühwarnsysteme",
+            "Agentic Foresight",
+            "Continuous Foresight",
+            "Szenarioentwicklung",
+            "KI-gestützte Strategieentwicklung",
+            "KI-Agenten",
+            "Innovationsmanagement"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://operation-zukunft.de/#website",
+          "url": "https://operation-zukunft.de/",
+          "name": "Operation Zukunft",
+          "inLanguage": "de-DE",
+          "about": {
+            "@id": "https://operation-zukunft.de/#organization"
+          },
+          "publisher": {
+            "@id": "https://operation-zukunft.de/#organization"
+          },
+          "author": {
+            "@id": "https://pillkahn.de/#person"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://operation-zukunft.de/blog/paul-erster-druck.html#webpage",
+          "url": "https://operation-zukunft.de/blog/paul-erster-druck.html",
+          "name": "Paul wird echt: der erste Druck | Operation Zukunft",
+          "description": "Vom KI-Agenten zur Figur: Paul kommt zum ersten Mal aus dem 3D-Drucker. Der Film zum ersten Druck und warum der schwierige Teil erst jetzt beginnt.",
+          "inLanguage": "de-DE",
+          "isPartOf": {
+            "@id": "https://operation-zukunft.de/#website"
+          },
+          "about": {
+            "@id": "https://operation-zukunft.de/#organization"
+          },
+          "dateModified": "2026-12-23"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://operation-zukunft.de/blog/paul-erster-druck.html#article",
+          "headline": "Paul wird echt: der erste Druck",
+          "description": "Vom KI-Agenten zur Figur: Paul kommt zum ersten Mal aus dem 3D-Drucker. Der Film zum ersten Druck und warum der schwierige Teil erst jetzt beginnt.",
+          "url": "https://operation-zukunft.de/blog/paul-erster-druck.html",
+          "mainEntityOfPage": {
+            "@id": "https://operation-zukunft.de/blog/paul-erster-druck.html#webpage"
+          },
+          "isPartOf": {
+            "@id": "https://operation-zukunft.de/#website"
+          },
+          "datePublished": "2026-12-23",
+          "dateModified": "2026-12-23",
+          "inLanguage": "de-DE",
+          "image": "https://operation-zukunft.de/videos/paul-erster-druck-vorschau.jpg",
+          "author": {
+            "@id": "https://pillkahn.de/#person"
+          },
+          "publisher": {
+            "@id": "https://operation-zukunft.de/#organization"
+          }
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+
+<div class="grid-bg"></div>
+
+<nav>
+    <a href="../index.html" class="nav-logo">OPERATION<span>::ZUKUNFT</span></a>
+    <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="Menü">☰</button>
+    <ul class="nav-links">
+        <li><a href="../index.html#angebote">Angebote</a></li>
+        <li><a href="../index.html#themen">Themen</a></li>
+        <li><a href="../videos/">Videos</a></li>
+        <li><a href="../cluster.html">Das Cluster</a></li>
+        <li><a href="./">Blog</a></li>
+        <li><a href="../index.html#kontakt">Kontakt</a></li>
+    </ul>
+</nav>
+
+<article>
+    <div class="article-meta">
+        <a href="./">← Blog</a> &nbsp;·&nbsp; Dezember 2026 &nbsp;·&nbsp; 3 Min. Lesezeit
+    </div>
+
+    <h1>Paul wird echt: der erste Druck</h1>
+
+    <div class="paul-film">
+        <figure>
+            <video controls preload="none" playsinline width="720" height="1280" poster="../videos/paul-erster-druck-poster.jpg" aria-label="Film: Paul wird zum ersten Mal als Figur gedruckt">
+                <source src="../videos/paul-erster-druck.mp4" type="video/mp4">
+            </video>
+        </figure>
+        <ol class="stationen">
+            <li><span class="zeit">Februar 2026</span><strong>Agent</strong> Paul startet als Software auf einem Server.</li>
+            <li><span class="zeit">Mai 2026</span><strong>Comic</strong> Agent George macht ihn zur Comicfigur.</li>
+            <li><span class="zeit">Dezember 2026</span><strong>Film</strong> Aus den Comics werden Videos.</li>
+            <li class="jetzt"><span class="zeit">Jetzt</span><strong>Figur</strong> Der erste Paul zum Anfassen.</li>
+            <li><span class="zeit">2027</span><strong>Roboter</strong> Paul soll laufen lernen.</li>
+        </ol>
+    </div>
+
+    <p>
+        <strong>Paul gibt es jetzt zum Anfassen.</strong> Der Film zeigt, wie er zum ersten Mal als Figur aus dem 3D-Drucker kommt. Bis dahin bestand er aus Software, Zeichnungen und bewegten Bildern.
+    </p>
+
+    <h2>Vom Server auf den Schreibtisch</h2>
+
+    <p>
+        Angefangen hat Paul im Februar als KI-Agent auf einem Server. Er beobachtet Märkte und trifft eigene Anlageentscheidungen, im Wettbewerb mit mir. Im Mai bekam er ein Gesicht: George, ein anderer Agent aus dem <a href="../cluster.html">Cluster</a>, machte ihn zur Comicfigur. Im Dezember folgten die Videos. Nun steht die erste Figur vor mir, mit großem Kopf, runden Augen und erhobenem Zeigefinger.
+    </p>
+
+    <h2>Der schwierige Teil beginnt erst</h2>
+
+    <p>
+        Die Figur kann noch nichts. Sie steht auf ihrem Sockel, mehr nicht. 2027 soll daraus ein Roboter werden, der laufen kann. Der Robotikforscher Hans Moravec hat 1988 in <em>Mind Children</em> beschrieben, warum das der härtere Teil ist: Computer in Intelligenztests oder beim Damespiel auf das Niveau von Erwachsenen zu bringen, ist vergleichsweise leicht. Ihnen die Wahrnehmung und Beweglichkeit eines einjährigen Kindes zu geben, ist schwer.
+    </p>
+
+    <p>
+        Paul durchläuft genau diese Reihenfolge. <strong>Mit Anlageentscheidungen hat er angefangen, das Gehen kommt zuletzt.</strong>
+    </p>
+
+    <h2>Was das mit Foresight zu tun hat</h2>
+
+    <p>
+        Viele Szenarien handeln davon, dass KI den Bildschirm verlässt und in die physische Welt kommt. Wie schnell das geht und woran es hakt, lässt sich nachlesen. Oder man baut selbst einen Roboter und merkt es bei jedem Schritt. Ich mache beides und berichte hier, wie es mit Paul weitergeht.
+    </p>
+
+    <div class="article-cta">
+        <p>Paul ist einer von fünf Agenten. Was die anderen vier tun, zeigt das Cluster:</p>
+        <a href="../cluster.html">Zum Agenten-Cluster →</a>
+    </div>
+
+    <a href="./" class="back-link">← Alle Beiträge</a>
+</article>
+
+<footer>
+    <div class="footer-links">
+        <a href="../index.html#impressum">Impressum</a>
+        <a href="../videos/">Videos</a>
+        <a href="https://pillkahn.de/">Ein Projekt von Prof. Dr. Ulf Pillkahn</a>
+        <!-- THEMEN-LINKS --><a href="../foresight-mit-ki-agenten/" data-track="footer-thema">Foresight mit KI-Agenten</a><a href="../szenariotechnik/" data-track="footer-thema">Szenariotechnik</a><a href="../corporate-foresight/" data-track="footer-thema">Corporate Foresight</a><a href="../szenarioentwicklung-mit-ki/" data-track="footer-thema">Szenarioentwicklung mit KI</a><a href="../zukunftsforschung/" data-track="footer-thema">Zukunftsforschung</a><!-- /THEMEN-LINKS -->
+    </div>
+    <p class="footer-copy">© 2026 Prof. Dr. Ulf Pillkahn · Operation Zukunft</p>
+</footer>
+
+<script src="../track.js?v=2026-11-12" defer></script>
+</body>
+</html>
