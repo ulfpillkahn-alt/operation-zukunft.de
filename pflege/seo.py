@@ -155,6 +155,22 @@ CLUSTER_BILD = {"url": DOMAIN + "/videos/cluster-poster.jpg", "w": 1920, "h": 10
                 "alt": "Das Agenten-Cluster von Operation Zukunft"}
 FILM_BILD = {"url": DOMAIN + "/videos/szenariofilme/szenariofilm-poster.jpg", "w": 1920, "h": 1080,
              "alt": "Szenarien als Film"}
+PAUL_BILD = {"url": DOMAIN + "/videos/paul-erster-druck-vorschau.jpg", "w": 1280, "h": 720,
+             "alt": "Paul wird echt: die erste gedruckte Figur"}
+PAUL_VIDEO = {
+    "@type": "VideoObject",
+    "@id": DOMAIN + "/blog/paul-erster-druck.html#video",
+    "name": "Paul wird echt: der erste Druck",
+    "description": "Der KI-Agent Paul kommt zum ersten Mal als Figur aus dem 3D-Drucker: vom Druckauftrag bis zum fertigen Modell.",
+    "thumbnailUrl": DOMAIN + "/videos/paul-erster-druck-vorschau.jpg",
+    "uploadDate": "2026-12-23",
+    "duration": "PT1M",
+    "contentUrl": DOMAIN + "/videos/paul-erster-druck.mp4",
+    "inLanguage": "de",
+    "creator": {"@id": PERSON_ID},
+    "publisher": {"@id": ORG_ID},
+    "mainEntityOfPage": {"@id": DOMAIN + "/blog/paul-erster-druck.html#webpage"},
+}
 
 # ------------------------------------------------------------------ Seiten
 # title/desc None = bisherigen Wert aus der Datei behalten
@@ -213,6 +229,8 @@ SEITEN = [
      "title": None, "desc": None},
     {"datei": "blog/szenarien-als-film.html", "veroeffentlicht": "2026-11-12",
      "title": None, "desc": None},
+    {"datei": "blog/paul-erster-druck.html", "veroeffentlicht": "2026-12-23",
+     "title": None, "desc": None, "bild": PAUL_BILD, "zusatz": [PAUL_VIDEO]},
 ]
 for s in SEITEN:
     if s["datei"].startswith("blog/"):
@@ -297,7 +315,7 @@ def graph(s, title, desc, url):
             "datePublished": s["veroeffentlicht"],
             "dateModified": s["veroeffentlicht"],
             "inLanguage": "de-DE",
-            "image": HERO["url"],
+            "image": s["bild"]["url"],
             "author": {"@id": PERSON_ID},
             "publisher": {"@id": ORG_ID},
         }
@@ -331,7 +349,8 @@ def fuss(t):
 
 
 def css(t):
-    return re.sub(r'(style\.css)\?v=[0-9a-z-]+', r'\1?v=' + CSS_VERSION, t)
+    # Neuere Stände (z. B. Startseite vom 23.12.2026) nicht zurücksetzen
+    return re.sub(r'(style\.css)\?v=([0-9a-z-]+)', lambda m: m[1] + "?v=" + max(m[2], CSS_VERSION), t)
 
 
 # ------------------------------------------------------------------ Lauf

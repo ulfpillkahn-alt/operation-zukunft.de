@@ -1,5 +1,16 @@
 # Changelog operation-zukunft.de
 
+## 2026-12-23 – Beitrag „Paul wird echt: der erste Druck“
+
+Rollback: `git revert` des Commits „Beitrag: Paul wird echt, der erste Druck“.
+
+- Neu: `blog/paul-erster-druck.html` über `pflege/blog/artikel.py`; rechts der Film (Hochformat, 60 s,
+  startet per Klick), links Pauls fünf Stationen. Auf schmalen Bildschirmen steht der Film zuerst.
+- Neu in `videos/`: `paul-erster-druck.mp4` (720 × 1280), Poster und Vorschaubild (16:9, auch für og:image).
+- Leiste „Aus dem Cluster“, Blog-Übersicht, `posts.json`, `sitemap.xml`, noscript-Listen (Startseite, Cluster).
+- `pflege/blog/build.py`: Artikel können eigenes CSS mitbringen (Feld `stil`). `pflege/seo.py`: Beitragsbild
+  und VideoObject je Beitrag; eine neuere `style.css`-Version wird nicht mehr zurückgesetzt.
+
 ## 2026-12-23 – Startseite: neuer Kopf mit Fünf-Schritte-Plan und Foresight-Film
 
 Rollback: `git revert` des Commits „Startseite: neuer Kopf mit Fünf-Schritte-Plan und Foresight-Film“.
