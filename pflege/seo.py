@@ -87,6 +87,26 @@ SITE = {
     "author": {"@id": PERSON_ID},
 }
 
+# Hauptangebot der Startseite (23.12.2026); Preise aus strategie-pakete.html
+FAAS = {
+    "@type": "Service",
+    "@id": "https://operation-zukunft.de/#foresight-as-a-service",
+    "name": "Foresight as a Service",
+    "serviceType": "Corporate Foresight",
+    "description": ("Laufende Marktbeobachtung, Szenarien und Strategietest in drei Umfängen: "
+                    "Strategie Light, Strategie Safari und Strategie Navigator."),
+    "url": "https://operation-zukunft.de/#angebote",
+    "areaServed": "DE",
+    "provider": {"@id": ORG_ID},
+    "offers": [
+        {"@type": "Offer", "name": n, "url": "https://operation-zukunft.de/strategie-pakete.html",
+         "priceCurrency": "EUR",
+         "priceSpecification": {"@type": "PriceSpecification", "price": p,
+                                "priceCurrency": "EUR", "valueAddedTaxIncluded": False}}
+        for n, p in (("Strategie Light", 4900), ("Strategie Safari", 9900), ("Strategie Navigator", 24900))
+    ],
+}
+
 LEISTUNGEN = [
     {
         "@type": "Service",
@@ -97,7 +117,7 @@ LEISTUNGEN = [
                         "oder ganztägiger Workshop mit dem Führungs- oder Innovationsteam, vor Ort "
                         "oder remote. Ergebnis: priorisierte Einsatzfelder, ein Fahrplan zur "
                         "Befähigung der Teams und ein konkreter nächster Schritt."),
-        "url": "https://operation-zukunft.de/#angebote",
+        "url": "https://operation-zukunft.de/#pearl-harbor",
         "areaServed": ["DE", "AT", "CH"],
         "provider": {"@id": ORG_ID},
         "offers": {
@@ -119,7 +139,7 @@ LEISTUNGEN = [
         "description": ("Konzeption, Aufbau, Inbetriebnahme und laufender Betrieb eines "
                         "Agenten-Systems für Recherche, Trendbeobachtung, Frühaufklärung und "
                         "Szenarien – Continuous Foresight statt einmaliger Studie."),
-        "url": "https://operation-zukunft.de/#angebote",
+        "url": "https://operation-zukunft.de/#sputnik",
         "areaServed": ["DE", "AT", "CH"],
         "provider": {"@id": ORG_ID},
     },
@@ -175,7 +195,9 @@ PAUL_VIDEO = {
 # ------------------------------------------------------------------ Seiten
 # title/desc None = bisherigen Wert aus der Datei behalten
 SEITEN = [
-    {"datei": "index.html", "pfad": "/", "title": "Foresight mit KI für Unternehmen | Operation Zukunft", "desc": None,
+    {"datei": "index.html", "pfad": "/", "title": "Foresight mit KI für Unternehmen | Operation Zukunft",
+     "desc": ("Foresight as a Service: Ihre eigene Zukunftsabteilung, ohne eine aufzubauen. "
+              "Marktbeobachtung, Szenarien und Strategietest ab 4.900 € zzgl. USt."),
      "og": "website", "bild": HERO, "art": "start"},
     {"datei": "cluster.html", "pfad": "/cluster.html", "title": None,
      "desc": ("Fünf Mac Minis, fünf KI-Agenten: Recherche, Szenarien und Veröffentlichung im "
@@ -298,7 +320,7 @@ def graph(s, title, desc, url):
         seite["mainEntity"] = {"@id": ORG_ID}
         # Bücher gehören zur Person, nicht zur Organisation: nur als Erwähnung der Seite
         seite["mentions"] = buecher(*BUCH)
-        knoten += [seite] + LEISTUNGEN
+        knoten += [seite, FAAS] + LEISTUNGEN
     elif s["art"] == "seite":
         knoten.append(seite)
     elif s["art"] == "blog":

@@ -1,5 +1,17 @@
 # Changelog operation-zukunft.de
 
+## 2026-12-23 – Startseite: ein Hauptangebot „Foresight as a Service“
+
+Rollback: `git revert` des Commits „Startseite: ein Hauptangebot, Foresight as a Service“.
+
+- Am Film: Knopf „20 Minuten Erstgespräch“, Telefonnummer, Termin per Mail.
+- `#angebote`: Foresight as a Service mit den Paketen Light, Safari, Navigator (Angaben aus
+  `strategie-pakete.html`) statt Paketband und zwei Bildkarten.
+- Workshop (`#pearl-harbor`) und Agenten (`#sputnik`) stehen gekürzt unter „Weitere Leistungen“ (`#leistungen`).
+- Szenariofilm-Band als Beispielergebnis; „Über mich“ direkt hinter dem Angebot; Menü mit sechs statt neun Punkten.
+- Links auf Agenten-Angebote zeigen auf `#sputnik`; `seo.py`: neue Beschreibung und Service „Foresight as a Service“.
+- Behoben: dunkelblaue, kaum lesbare Buchlinks in „Über mich“.
+
 ## 2026-12-23 – Beitrag „Paul wird echt: der erste Druck“
 
 Rollback: `git revert` des Commits „Beitrag: Paul wird echt, der erste Druck“.

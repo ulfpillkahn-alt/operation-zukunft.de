@@ -20,7 +20,7 @@ desc=("Schwache Signale früh erkennen: Wie KI-Agenten Trend- und Technologiemon
 kurz="Schwache Signale mit KI-Agenten",
 teaser="Wie KI-Agenten Trend- und Technologiemonitoring rund um die Uhr übernehmen.",
 cta=("KI-Agenten für Ihr Trend- und Technologiemonitoring: als Aufbauprojekt oder als monatlicher Service.",
-     "../index.html#angebote", "Agenten-Angebot ansehen →"),
+     "../index.html#sputnik", "Agenten-Angebot ansehen →"),
 body="""
     <p>
         1975 veröffentlichte Igor Ansoff einen Aufsatz, der die strategische Frühaufklärung bis heute prägt: <em>Managing Strategic Surprise by Response to Weak Signals</em>. Seine These: Strategische Überraschungen kündigen sich fast immer an – nur eben leise, unscharf und verstreut. <strong>Wer diese schwachen Signale früh aufnimmt, gewinnt Handlungszeit.</strong>
@@ -303,7 +303,7 @@ desc=("Technology Readiness Level, Hype Cycle und Amaras Gesetz: Wie Unternehmen
 kurz="Technologiereife richtig einschätzen",
 teaser="Wie Unternehmen die Reife neuer Technologien realistisch bewerten und Fehlinvestitionen vermeiden.",
 cta=("Technologien systematisch beobachten statt Schlagzeilen hinterherzulaufen: KI-Agenten für Ihr Technologiemonitoring.",
-     "../index.html#angebote", "Agenten-Angebot ansehen →"),
+     "../index.html#sputnik", "Agenten-Angebot ansehen →"),
 body="""
     <p>
         Fast jede Woche verkündet eine Schlagzeile einen Durchbruch: eine neue Batteriechemie, ein Quantenrechner mit Rekordwerten, eine Therapie, die das Altern umkehrt. Für Unternehmen stellt sich jedes Mal dieselbe Frage: <strong>Müssen wir jetzt handeln – oder ist das noch Jahre entfernt?</strong>
