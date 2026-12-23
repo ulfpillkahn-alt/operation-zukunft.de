@@ -39,7 +39,7 @@
 
 
 
-    <link rel="stylesheet" href="style.css?v=2026-11-22">
+    <link rel="stylesheet" href="style.css?v=2026-12-23">
     <!-- Strukturdaten: generiert von pflege/seo.py nach dem Cluster-Standard -->
     <script type="application/ld+json">
     {
@@ -238,23 +238,48 @@
     </div>
     <div class="hero-scrim" aria-hidden="true"></div>
     <div class="hero-inner">
-        <span class="hero-badge">Foresight · Beratung · Agenten</span>
-        <h1 class="parallax-layer">Zukunft entdecken <span class="highlight">mit KI</span><span class="hero-h1-sub">Corporate Foresight und KI-Agenten für Innovation und Strategie</span></h1>
-        <p class="hero-lead">Foresight mit KI heißt: Agenten beobachten Märkte und Technologien, entwerfen Szenarien und prüfen Strategien. Die Entscheidung bleibt bei Ihnen.</p>
+        <h1 class="parallax-layer">Zukunft entdecken <span class="highlight">mit KI</span></h1>
 
-        <!-- ===================== AUSGANGSLAGE =====================
-             Zwischen Slogan und Angeboten: die Frage des Besuchers, damit
-             er sein eigenes Problem wiedererkennt, bevor Preise kommen. -->
-        <section id="ausgangslage" class="problem reveal" aria-labelledby="problem-title">
-          <p class="section-label">Die Ausgangslage</p>
-          <h2 id="problem-title" class="problem-title">Überall KI. Aber wie kommt sie in Ihr Unternehmen?</h2>
-          <p class="problem-lead">KI verspricht enorme Effizienzgewinne. Für die meisten Unternehmen ist die Frage längst nicht mehr, ob sie KI einsetzen, sondern wie:</p>
-          <ul class="problem-questions">
-            <li>Wie bringen wir KI-Fähigkeiten wirklich ins Unternehmen – in Teams und Prozesse, nicht nur in einzelne Tools?</li>
-            <li>Wie macht KI unseren Innovationsprozess schneller und treffsicherer?</li>
-            <li>Wie erkennen wir mit KI früher, was auf uns zukommt?</li>
-          </ul>
-        </section>
+        <!-- ===================== KOPF: PLAN UND FILM (23.12.2026) =====================
+             Links der Fünf-Schritte-Plan, rechts der Foresight-Film. Auf schmalen
+             Bildschirmen steht der Film zuerst. -->
+        <div class="kopf-raster">
+            <div class="plan">
+                <h2 class="plan-titel">Foresight in fünf Schritten</h2>
+                <ol class="plan-schritte">
+                    <li>
+                        <h3>Hinsehen</h3>
+                        <p>Schwache Signale erkennen, bevor sie in der Zeitung stehen.</p>
+                    </li>
+                    <li>
+                        <h3>Deuten</h3>
+                        <p>Klären, was diese Signale für Ihr Geschäft bedeuten.</p>
+                    </li>
+                    <li>
+                        <h3>Vorausdenken</h3>
+                        <p>Mehrere Szenarien entwerfen statt einer Prognose.</p>
+                    </li>
+                    <li>
+                        <h3>Prüfen</h3>
+                        <p>Testen, ob Ihre Strategie in jedem Szenario trägt.</p>
+                    </li>
+                    <li>
+                        <h3>Entscheiden</h3>
+                        <p>Festlegen, was Sie heute schon tun.</p>
+                    </li>
+                </ol>
+            </div>
+            <figure class="kopf-film">
+                <video controls preload="none" playsinline width="1280" height="720"
+                       poster="videos/foresight-film/foresight-film-poster.jpg"
+                       aria-label="Foresight-Film mit Prof. Dr. Ulf Pillkahn, 48 Sekunden">
+                    <source src="videos/foresight-film/foresight-film.mp4" type="video/mp4">
+                    <track kind="captions" srclang="de" label="Deutsch" src="videos/foresight-film/foresight-film-untertitel.vtt">
+                </video>
+                <figcaption>48 Sekunden · mit Ton · KI-generiert</figcaption>
+            </figure>
+        </div>
+
 
         <!-- ===================== ANGEBOTE =====================
              Zwei buchbare Einstiege mit Preis, above the fold.
@@ -263,10 +288,6 @@
              trägt .offer-media einen Verlauf als Ersatz (main.js blendet das
              kaputte <img> aus). -->
         <div class="offer-grid" id="angebote">
-            <div class="offer-intro reveal">
-              <p class="offer-intro-lead">Dafür gibt es keinen Standardweg.</p>
-              <p>Was in einem Unternehmen funktioniert, hängt von seinen Prozessen, seinen Daten und seinen Menschen ab. Deshalb konfiguriere ich jede Lösung für Ihr Unternehmen – vom ersten Workshop bis zum laufenden Agenten-System. Seit 2014 begleite ich Unternehmen und Organisationen beim Aufbau von Foresight- und Innovationsstrukturen und in konkreten Foresight- und Innovationsprojekten.</p>
-            </div>
             <!-- Strategie-Pakete 2027 (21.11.2026): Band zwischen Brücke und Karten,
                  im Raster über die volle Breite -->
             <div class="sp-band reveal">
@@ -314,6 +335,12 @@
                     <a href="cluster.html" class="offer-more" data-track="angebot-cluster">Einblick ins Lab: Das Cluster →</a>
                 </div>
             </article>
+        </div>
+
+        <!-- Aus dem früheren Kopf übernommen (23.12.2026): Suchbegriff der Startseite und Erfahrung -->
+        <div class="angebote-nachsatz reveal">
+            <p>Foresight mit KI heißt: Agenten beobachten Märkte und Technologien, entwerfen Szenarien und prüfen Strategien. Die Entscheidung bleibt bei Ihnen.</p>
+            <p>Seit 2014 begleite ich Unternehmen und Organisationen beim Aufbau von Foresight- und Innovationsstrukturen und in konkreten Foresight- und Innovationsprojekten.</p>
         </div>
 
         <!-- Hinweis auf die Szenariofilme, mit 20-Sekunden-Teaser der vier Szenarien

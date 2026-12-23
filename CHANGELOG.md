@@ -1,5 +1,16 @@
 # Changelog operation-zukunft.de
 
+## 2026-12-23 – Startseite: neuer Kopf mit Fünf-Schritte-Plan und Foresight-Film
+
+Rollback: `git revert` des Commits „Startseite: neuer Kopf mit Fünf-Schritte-Plan und Foresight-Film“.
+
+- Kopf: Überschrift bleibt, darunter links „Foresight in fünf Schritten“, rechts der Foresight-Film
+  (48 s, mit Ton, startet per Klick, Untertitel). Auf schmalen Bildschirmen steht der Film zuerst.
+- Neu: `videos/foresight-film/` (mp4 720p, Standbild, VTT). „KI-generiert“ ist im Bild eingeblendet.
+- Entfallen: Schild, Unterzeile der H1, Block „Ausgangslage“, Brückentext „Dafür gibt es keinen Standardweg“.
+- Unverändert unter die Angebote gesetzt: „Foresight mit KI heißt: …“ und „Seit 2014 begleite ich …“.
+- Angebote und Filmband sind so breit wie der Kopf. `style.css?v=2026-12-23` nur auf der Startseite.
+
 ## 2026-11-23 – Mediathek: Film 3 „Der Pearl-Harbor-Effekt“
 
 Commit `2253641`, live seit 2026-11-23. YouTube `Jy-NL_2-KJ0`. Rollback: `git revert 2253641`.
