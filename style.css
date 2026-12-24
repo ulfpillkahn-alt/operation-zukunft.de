@@ -2233,10 +2233,7 @@ nav.brotkrumen {
 .faas-vergleich:hover { text-decoration: underline; text-underline-offset: 4px; }
 .faas-mandate { margin: 0.6rem 0 2.6rem; font-size: 0.95rem; color: var(--text-secondary); }
 @media (min-width: 1100px) {
-    .faas /* „Preis auf Anfrage“ in der Zeilenhöhe der Preiszahl daneben */
-.sp-preis--anfrage { font-size: 1.45rem; line-height: 1.594; }
-.sp-preis--anfrage .sp-steuer { line-height: 1.1; }
-.faas-rahmen { min-height: 4.1rem; }
+    .faas .faas-rahmen { min-height: 4.1rem; }
     .faas .faas-ergebnis { min-height: 4.4rem; }
 }
 .about-content p a:not([class]) { color: var(--accent); text-underline-offset: 3px; }
