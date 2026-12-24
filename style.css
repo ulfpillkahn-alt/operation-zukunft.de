@@ -2215,6 +2215,9 @@ nav.brotkrumen {
 .faas .sp-paket-name { margin-bottom: 0.15rem; }
 .faas-wofuer { color: var(--accent); font-size: 0.98rem; margin: 0 0 1.1rem; }
 .faas .sp-preis { margin-bottom: 0.8rem; }
+/* „Preis auf Anfrage“ in der Zeilenhöhe der Preiszahl daneben */
+.sp-preis--anfrage { font-size: 1.45rem; line-height: 1.594; }
+.sp-preis--anfrage .sp-steuer { line-height: 1.1; }
 .faas-rahmen { font-size: 0.92rem; line-height: 1.45; color: var(--text-secondary); margin: 0 0 1.2rem; padding-bottom: 1.2rem; border-bottom: 1px solid var(--border-bright); }
 .faas .offer-list li { font-size: 0.98rem; color: var(--text-primary); }
 .faas-ergebnis { font-weight: 600; line-height: 1.45; margin: 0 0 1.4rem; }
@@ -2230,7 +2233,10 @@ nav.brotkrumen {
 .faas-vergleich:hover { text-decoration: underline; text-underline-offset: 4px; }
 .faas-mandate { margin: 0.6rem 0 2.6rem; font-size: 0.95rem; color: var(--text-secondary); }
 @media (min-width: 1100px) {
-    .faas .faas-rahmen { min-height: 4.1rem; }
+    .faas /* „Preis auf Anfrage“ in der Zeilenhöhe der Preiszahl daneben */
+.sp-preis--anfrage { font-size: 1.45rem; line-height: 1.594; }
+.sp-preis--anfrage .sp-steuer { line-height: 1.1; }
+.faas-rahmen { min-height: 4.1rem; }
     .faas .faas-ergebnis { min-height: 4.4rem; }
 }
 .about-content p a:not([class]) { color: var(--accent); text-underline-offset: 3px; }

@@ -108,7 +108,6 @@ LEISTUNGEN_ZUSATZ = [
             "@type": "AggregateOffer",
             "priceCurrency": "EUR",
             "lowPrice": 4900,
-            "highPrice": 24900,
             "offerCount": 3,
         },
     },

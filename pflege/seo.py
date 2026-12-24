@@ -99,11 +99,16 @@ FAAS = {
     "areaServed": "DE",
     "provider": {"@id": ORG_ID},
     "offers": [
-        {"@type": "Offer", "name": n, "url": "https://operation-zukunft.de/strategie-pakete.html",
+        {"@type": "Offer", "name": "Strategie Light",
+         "url": "https://operation-zukunft.de/strategie-pakete.html",
          "priceCurrency": "EUR",
-         "priceSpecification": {"@type": "PriceSpecification", "price": p,
-                                "priceCurrency": "EUR", "valueAddedTaxIncluded": False}}
-        for n, p in (("Strategie Light", 4900), ("Strategie Safari", 9900), ("Strategie Navigator", 24900))
+         "priceSpecification": {"@type": "PriceSpecification", "price": 4900,
+                                "priceCurrency": "EUR", "valueAddedTaxIncluded": False}},
+        # Preis auf Anfrage (Entscheidung 24.12.2026)
+        {"@type": "Offer", "name": "Strategie Safari",
+         "url": "https://operation-zukunft.de/strategie-pakete.html"},
+        {"@type": "Offer", "name": "Strategie Navigator",
+         "url": "https://operation-zukunft.de/strategie-pakete.html"},
     ],
 }
 

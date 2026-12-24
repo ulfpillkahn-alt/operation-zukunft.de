@@ -1,5 +1,14 @@
 # Changelog operation-zukunft.de
 
+## 2026-12-24 – Preise: nur noch Strategie Light beziffert
+
+Rollback: `git revert` des Commits „Preise: Safari und Navigator auf Anfrage“.
+
+- Strategie Light bleibt bei 4.900 € zzgl. USt.; Safari und Navigator stehen auf „Preis auf Anfrage“
+  (Startseite, Paketseite, drei Leitseiten, Strukturdaten, `llms.txt`).
+- Paketseite: Roadmaps im Navigator „nach Absprache“ statt „gegen Aufpreis“.
+- Leitseiten: Strukturdaten für Workshop und Agenten zeigen auf `#pearl-harbor` und `#sputnik`.
+
 ## 2026-12-23 – Startseite: ein Hauptangebot „Foresight as a Service“
 
 Rollback: `git revert` des Commits „Startseite: ein Hauptangebot, Foresight as a Service“.
