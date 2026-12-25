@@ -101,7 +101,7 @@ FAAS = {
     "offers": [
         {"@type": "Offer", "name": "Strategie Light",
          "url": "https://operation-zukunft.de/strategie-pakete.html"},
-        # Alle Preise auf Anfrage (Entscheidung 25.12.2026)
+        # Pakete auf Anfrage, nur der Workshop trägt einen Preis (Entscheidung 25.12.2026)
         {"@type": "Offer", "name": "Strategie Safari",
          "url": "https://operation-zukunft.de/strategie-pakete.html"},
         {"@type": "Offer", "name": "Strategie Navigator",
@@ -122,6 +122,16 @@ LEISTUNGEN = [
         "url": "https://operation-zukunft.de/#pearl-harbor",
         "areaServed": ["DE", "AT", "CH"],
         "provider": {"@id": ORG_ID},
+        "offers": {
+            "@type": "Offer",
+            "priceCurrency": "EUR",
+            "priceSpecification": {
+                "@type": "PriceSpecification",
+                "minPrice": 1500,
+                "priceCurrency": "EUR",
+                "valueAddedTaxIncluded": False,
+            },
+        },
     },
     {
         "@type": "Service",
