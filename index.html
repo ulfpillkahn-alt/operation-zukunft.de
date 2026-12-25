@@ -39,7 +39,7 @@
 
 
 
-    <link rel="stylesheet" href="style.css?v=2026-12-25b">
+    <link rel="stylesheet" href="style.css?v=2026-12-25c">
     <!-- Strukturdaten: generiert von pflege/seo.py nach dem Cluster-Standard -->
     <script type="application/ld+json">
     {
@@ -247,7 +247,7 @@
         <li><a href="#ueber">Über mich</a></li>
         <li><a href="#themen" data-track="nav-themen">Themen</a></li>
         <li><a href="videos/" data-track="nav-videos">Videos</a></li>
-        <li><a href="#publikationen">Buch &amp; Workbooks</a></li>
+        <li><a href="/buecher.html" data-track="nav-buecher">Bücher</a></li>
         <li><a href="#kontakt">Kontakt</a></li>
     </ul>
 </nav>
@@ -286,6 +286,7 @@
                     <a href="#angebote" class="btn btn-outline" data-track="kopf-pakete">Pakete ansehen</a>
                 </div>
                 <p class="kopf-direkt">Oder direkt: <a href="tel:+4915236191599" data-track="kopf-telefon">+49 152 3619 1599</a><span data-ohne-formular> · <a href="mailto:info@operation-zukunft.de?subject=Terminwunsch%20Erstgespr%C3%A4ch%20Foresight%20as%20a%20Service&amp;body=Worum%20geht%20es%3F%0D%0A%0D%0A%0D%0AZeitrahmen%3A%0D%0A%0D%0ATelefon%20f%C3%BCr%20R%C3%BCckfragen%20(optional)%3A%0D%0A" data-track="kopf-mail">Termin per Mail</a></span></p>
+                <p class="kopf-beleg">Erfahrung aus mehr als zehn Foresight-Projekten, unter anderem bei Audi.</p>
             </div>
             <figure class="kopf-film">
                 <video controls preload="none" playsinline width="1280" height="720"
@@ -442,11 +443,12 @@
             <p class="reveal">Professor an der FOM Hochschule mit den Lehrgebieten Innovationsmanagement, Technologiemanagement, Business Model Innovation und Plattformökonomie. Promotion an der Ludwig-Maximilians-Universität München zum Thema „Innovation zwischen Planung und Zufall — Bausteine einer Theorie der bewussten Irritation" (magna cum laude).</p>
             <p class="reveal">Langjährige Tätigkeit als Strategy Consultant bei Siemens Corporate Technology, wo unter anderem die „Pictures of the Future"-Methodik mitentwickelt wurde. Inhaber zahlreicher Patente und Erfindungsmeldungen. Lehraufträge an der Zeppelin Universität Friedrichshafen und der TU München.</p>
 
-            <p class="reveal">Die Methoden von Operation Zukunft beruhen auf vier Büchern: „<a href="https://pillkahn.de/publikationen/trends-und-szenarien/" data-track="buch-ueber">Trends und Szenarien als Werkzeuge zur Strategieentwicklung</a>“ (2007), „<a href="https://pillkahn.de/publikationen/weisheit-der-roulettekugel/" data-track="buch-ueber">Die Weisheit der Roulettekugel</a>“ (2013), „<a href="https://pillkahn.de/publikationen/the-automated-future/" data-track="buch-ueber">The Automated Future</a>“ (2026) und das demnächst erscheinende „<a href="https://pillkahn.de/publikationen/#flipped-foresight-buch" data-track="buch-ueber">Flipped Foresight</a>“.</p>
+            <p class="reveal" id="publikationen">Die Methoden von Operation Zukunft beruhen auf vier Büchern: „<a href="https://pillkahn.de/publikationen/trends-und-szenarien/" data-track="buch-ueber">Trends und Szenarien als Werkzeuge zur Strategieentwicklung</a>“ (2007), „<a href="https://pillkahn.de/publikationen/weisheit-der-roulettekugel/" data-track="buch-ueber">Die Weisheit der Roulettekugel</a>“ (2013), „<a href="https://pillkahn.de/publikationen/the-automated-future/" data-track="buch-ueber">The Automated Future</a>“ (2026) und das demnächst erscheinende „<a href="https://pillkahn.de/publikationen/#flipped-foresight-buch" data-track="buch-ueber">Flipped Foresight</a>“.</p>
             <!-- Die Person ist pillkahn.de, nicht pillkahn.com (das ist Pauls Dashboard).
                  Die vollständige Liste aller Domains steht nur auf pillkahn.de/oekosystem/. -->
             <div class="about-links reveal">
                 <a href="https://pillkahn.de/about/" class="about-link">Mehr über Prof. Dr. Ulf Pillkahn</a>
+                <a href="buecher.html" class="about-link" data-track="ueber-buecher">Bücher und Workbooks</a>
                 <a href="https://pillkahn.de/publikationen/" class="about-link">Publikationen</a>
                 <a href="https://pillkahn.de/oekosystem/" class="about-link">Alle Projekte im Überblick</a>
             </div>
@@ -563,58 +565,6 @@
     </div>
 </section>
 <!-- MEDIATHEK:ENDE -->
-
-<!-- ===================== BUCH & WORKBOOKS (nachgeordnet) ===================== -->
-<section id="publikationen">
-    <div class="section-full">
-        <p class="section-label reveal">Fundament</p>
-        <h2 class="section-title reveal">Buch &amp; Workbook</h2>
-        <p class="section-intro reveal">Die Methode hinter dem Angebot, zum Nachlesen und Nachbauen.</p>
-
-        <!-- Verfügbare Titel (25.12.2026). Angekündigte Titel stehen nur im Satz darunter. -->
-        <div class="book-grid">
-            <div class="book-cover reveal">
-                <picture>
-                    <source srcset="Titelbild.webp" type="image/webp">
-                    <img src="Titelbild.png" alt="The Automated Future – Buchcover" loading="lazy" width="900" height="1342">
-                </picture>
-            </div>
-            <div class="book-content reveal" data-delay="1">
-                <h3>The Automated Future</h3>
-                <p class="book-subtitle">Strategieentwicklung mit KI</p>
-                <p>Klassische Zukunftsforschung ist zu langsam geworden: Bis eine Strategieabteilung ihre Daten gesichtet hat, hat sich der Markt schon weitergedreht. In diesem Buch zeige ich, wie KI-Agenten die Szenarioarbeit beschleunigen. Die Maschine liefert die Optionen, die Entscheidung trifft der Mensch.</p>
-                <div class="book-meta">Taschenbuch, 222 Seiten &nbsp;·&nbsp; April 2026 &nbsp;·&nbsp; auch als E-Book</div>
-                <div class="book-actions">
-                    <a href="https://www.amazon.de/dp/B0GW838SFR" class="btn btn-amazon" target="_blank" rel="noopener">Bei Amazon →</a>
-                    <a href="https://pillkahn.de/publikationen/the-automated-future/" class="btn btn-outline" data-track="buch-start">Mehr zum Buch</a>
-                </div>
-            </div>
-        </div>
-
-        <div class="workbooks-grid workbooks-grid--einzeln">
-            <!-- Workbook 1: OpenClaw (unverändert, von Position links nach rechts verschoben) -->
-            <div class="wb-card reveal" data-delay="2">
-                <span class="badge-available">Verfügbar</span>
-                <div class="wb-card-cover">
-                    <picture>
-                        <source srcset="Workbook1-Basis.webp" type="image/webp">
-                        <img src="Workbook1-Basis.png" alt="Workbook 1: OpenClaw for Dummies — Cover" loading="lazy" width="900" height="1282">
-                    </picture>
-                </div>
-                <div class="wb-card-number">Workbook 01</div>
-                <h4>OpenClaw for Dummies</h4>
-                <p class="wb-card-subtitle">Dein Leitfaden für den ersten Agenten</p>
-                <p class="wb-card-desc">Von Null auf den ersten KI-Agenten: planen, bauen, integrieren, testen, bereitstellen. Praxisorientiert, ohne Fachjargon.</p>
-                <div class="wb-card-actions">
-                    <a href="downloads/OpenClaw-Basis-upload.pdf" class="wb-btn wb-btn-basis" download onclick="trackDownload('openclaw-basis')">↓ Basis-Version (kostenlos)</a>
-                    <a href="https://payhip.com/b/1AEYf" class="wb-btn wb-btn-pro" target="_blank" rel="noopener">Vollversion kaufen →</a>
-                </div>
-                <div class="wb-counter"><span class="wb-counter-num" id="counter-openclaw-basis">…</span> Downloads</div>
-            </div>
-        </div>
-        <p class="buch-ausblick reveal">In Arbeit: das Buch „Flipped Foresight“. Das <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7322758" target="_blank" rel="noopener">Paper dazu</a> können Sie schon lesen.</p>
-    </div>
-</section>
 
 <!-- ===================== KONTAKT ===================== -->
 <section id="kontakt">

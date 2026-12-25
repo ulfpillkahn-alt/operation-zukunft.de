@@ -452,7 +452,6 @@ section { position: relative; z-index: 1; padding: 6rem 0; }
 .prototype-banner a { color: var(--accent); font-weight: 600; }
 
 /* ---------- 7. Buch & Workbooks (nachgeordnet) ---------- */
-#publikationen { background: var(--bg-1); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
 .book-grid { display: grid; grid-template-columns: 250px 1fr; gap: 3rem; align-items: start; margin-top: 3rem; }
 .book-cover { position: relative; }
 .book-cover img {
@@ -2282,6 +2281,11 @@ nav.brotkrumen {
 @media (max-width: 560px) {
     .workbooks-grid--einzeln .wb-card { grid-template-columns: 84px minmax(0, 1fr); column-gap: 1rem; padding: 1.2rem; }
     .workbooks-grid--einzeln .badge-available { display: none; }
+    .workbooks-grid--einzeln .badge-coming { position: static; justify-self: start; margin-bottom: 0.5rem; }
+    .workbooks-grid--einzeln .wb-card { grid-template-rows: none; }
+    .workbooks-grid--einzeln .wb-card-cover { grid-row: 1 / span 4; margin-bottom: 1rem; }
+    .workbooks-grid--einzeln .wb-card > :is(.wb-card-desc, .wb-card-actions, .wb-counter):not(.badge-available) { grid-column: 1 / -1; }
+    .workbooks-grid--einzeln h4, .workbooks-grid--einzeln .wb-card-subtitle { hyphens: auto; overflow-wrap: anywhere; }
 }
 .buch-ausblick { margin-top: 2rem; color: var(--text-secondary); }
 
@@ -2307,9 +2311,15 @@ nav.brotkrumen {
 .sp-buch a { color: var(--accent); text-underline-offset: 3px; }
 
 /* Startseite kürzer: weniger Leerraum zwischen den Abschnitten, Themen auf dem Handy als Liste */
-#leistungen, #themen, #videos, #publikationen { padding-top: 3.4rem; padding-bottom: 3.4rem; }
+#leistungen, #themen, #videos { padding-top: 3.4rem; padding-bottom: 3.4rem; }
 @media (max-width: 768px) {
     #themen .themen-karte { padding: 1rem 1.2rem; }
     #themen .themen-karte p { display: none; }
     #themen .themen-karte h3 { margin-bottom: 0.3rem; }
 }
+
+/* Buchseite und Referenzzeile (25.12.2026) */
+.kopf-beleg { margin: 1.1rem 0 0; padding-top: 1.1rem; border-top: 1px solid var(--border); font-size: 0.95rem; color: var(--text-primary); }
+.buch-gruppe { font-family: var(--font-display); font-size: 1.35rem; font-weight: 700; margin: 4rem 0 0; }
+.buchseite .book-grid, .buchseite .workbooks-grid { margin-top: 1.6rem; }
+#publikationen { scroll-margin-top: 7rem; }

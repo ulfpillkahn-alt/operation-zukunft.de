@@ -40,6 +40,7 @@ Prof. Dr. Ulf Pillkahn ist Professor an der FOM Hochschule (Innovations- und Tec
 
 ## Publikationen
 
+- [Bücher und Workbooks](https://operation-zukunft.de/buecher.html): alle Titel auf einer Seite, mit Downloads und Kauflinks.
 - [The Automated Future](https://pillkahn.de/publikationen/the-automated-future/): Strategieentwicklung mit KI und Agenten (2026).
 - [Flipped Foresight: Wie Maschinen Zukünfte entwerfen und Menschen entscheiden](https://pillkahn.de/publikationen/#flipped-foresight-buch): Buch, erscheint 2026.
 - [Die Weisheit der Roulettekugel](https://pillkahn.de/publikationen/weisheit-der-roulettekugel/): Innovation durch Irritation – Zufall als Methode im Innovationsmanagement (Publicis 2013).

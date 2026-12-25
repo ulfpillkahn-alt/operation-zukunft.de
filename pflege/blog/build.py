@@ -44,7 +44,7 @@ NAV = """<nav>
         <li><a href="/#ueber">Über mich</a></li>
         <li><a href="/#themen" data-track="nav-themen">Themen</a></li>
         <li><a href="/videos/" data-track="nav-videos">Videos</a></li>
-        <li><a href="/#publikationen">Buch &amp; Workbooks</a></li>
+        <li><a href="/buecher.html" data-track="nav-buecher">Bücher</a></li>
         <li><a href="/#kontakt">Kontakt</a></li>
     </ul>
 </nav>"""
@@ -173,7 +173,7 @@ for f in os.listdir(P("blog")):
     t = lies(P("blog", f))
     if 'http-equiv="refresh"' in t:
         continue  # Weiterleitungsseiten (z. B. Video 19) erzeugt pflege/videos/build.py
-    t2 = (t.replace('<a href="/#buch">Buch</a>', '<a href="/#publikationen">Buch</a>')
+    t2 = (t.replace('<a href="/#buch">Buch</a>', '<a href="/buecher.html">Bücher</a>')
            .replace('href="/#blog"', 'href="./"'))
     if "track.js" not in t2:
         t2 = t2.replace("</body>", '<script src="../track.js?v=2026-11-12" defer></script>\n</body>', 1)

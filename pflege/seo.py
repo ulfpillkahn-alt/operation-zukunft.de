@@ -27,7 +27,7 @@ import sys
 BASIS = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMAIN = "https://operation-zukunft.de"
 HEUTE = "2026-12-25"
-CSS_VERSION = "2026-12-25"
+CSS_VERSION = "2026-12-25c"
 
 # ------------------------------------------------------------------ Kanon
 PERSON_ID = "https://pillkahn.de/#person"
@@ -208,6 +208,11 @@ SEITEN = [
      "desc": ("Fünf Mac Minis, fünf KI-Agenten: Recherche, Szenarien und Veröffentlichung im "
               "Dauerbetrieb – der laufende Proof of Concept für Foresight-Agenten."),
      "og": "website", "bild": CLUSTER_BILD, "art": "seite"},
+    {"datei": "buecher.html", "pfad": "/buecher.html",
+     "title": "Bücher und Workbooks von Ulf Pillkahn | Operation Zukunft",
+     "desc": ("The Automated Future, Flipped Foresight, Trends und Szenarien, Die Weisheit der "
+              "Roulettekugel: Bücher und Workbooks zu Foresight mit KI."),
+     "og": "website", "bild": HERO, "art": "seite", "erwaehnt": list(BUCH)},
     {"datei": "szenariofilme.html", "pfad": "/szenariofilme.html", "title": None,
      "desc": ("Szenarien als Film: vier Zukünfte, vier kurze Filme, ein direkter Vergleich. "
               "Für Strategieworkshops, Führungskreise und interne Kommunikation."),
@@ -327,6 +332,8 @@ def graph(s, title, desc, url):
         seite["mentions"] = buecher(*BUCH)
         knoten += [seite, FAAS] + LEISTUNGEN
     elif s["art"] == "seite":
+        if s.get("erwaehnt"):
+            seite["mentions"] = buecher(*s["erwaehnt"])
         knoten.append(seite)
     elif s["art"] == "blog":
         # Inhalt unverändert: dateModified bleibt das Erscheinungsdatum

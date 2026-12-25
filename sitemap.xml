@@ -5,7 +5,7 @@
        gehoeren NICHT in die Sitemap: Google ignoriert Fragmente. -->
   <url>
     <loc>https://operation-zukunft.de/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
 
   <!-- Unterseite: Szenarien als Film -->
@@ -18,6 +18,12 @@
   <url>
     <loc>https://operation-zukunft.de/strategie-pakete.html</loc>
     <lastmod>2026-11-22</lastmod>
+  </url>
+
+  <!-- Unterseite: Bücher und Workbooks -->
+  <url>
+    <loc>https://operation-zukunft.de/buecher.html</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
 
   <!-- Unterseite: das Agenten-Cluster -->

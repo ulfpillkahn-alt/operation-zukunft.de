@@ -486,7 +486,7 @@ def weiterleitung(s):
 """
 
 
-WURZELSEITEN = ["index.html", "cluster.html", "szenariofilme.html", "strategie-pakete.html"]
+WURZELSEITEN = ["index.html", "cluster.html", "buecher.html", "szenariofilme.html", "strategie-pakete.html"]
 
 
 # ------------------------------------------------------------------ Lauf
