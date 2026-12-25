@@ -26,8 +26,8 @@ import sys
 
 BASIS = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMAIN = "https://operation-zukunft.de"
-HEUTE = "2026-11-22"
-CSS_VERSION = "2026-11-22"
+HEUTE = "2026-12-25"
+CSS_VERSION = "2026-12-25"
 
 # ------------------------------------------------------------------ Kanon
 PERSON_ID = "https://pillkahn.de/#person"

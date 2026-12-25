@@ -1,5 +1,17 @@
 # Changelog operation-zukunft.de
 
+## 2026-12-25 – Prüfbericht, Teil 1: Technik und Einheitlichkeit
+
+Rollback: `git revert` des Commits „Prüfbericht Teil 1: Technik, Menü, Kontrast“.
+
+- Hintergrundfilm `videos/hero-loop.mp4`: 0,26 statt 5,3 MB (720p, ohne Ton).
+- Neu: `favicon.ico`, `apple-touch-icon.png`. `--text-dim` aufgehellt (Kontrast mindestens 4,9:1).
+- Ein Menü mit sechs Punkten auf allen Seiten; Pakete 2027, Das Cluster und Blog stehen dafür in der Fußzeile.
+- Interne Links zeigen auf `/` statt `index.html` (GitHub Pages kann keine 301-Regel und kein HSTS setzen).
+- `cluster.html` durchgehend „Sie“; ScMI-Link berichtigt.
+- Videoseiten: Hinweis mit YouTube-Link, wenn die mp4 nicht lädt.
+- Offen: `pillkahn.de/media/zukunftsforschung-1080p.mp4` fehlt auf dem Server (404).
+
 ## 2026-12-24 – Preise: nur noch Strategie Light beziffert
 
 Rollback: `git revert` des Commits „Preise: Safari und Navigator auf Anfrage“.

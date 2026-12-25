@@ -328,7 +328,13 @@ def videoseite(f, vorlage=False):
             <source src="{f["mp4"]}" type="video/mp4">
             <track kind="subtitles" srclang="de" label="Deutsch" src="{f["vtt"]}">
         </video>
+        <p class="video-ersatz" id="video-ersatz" hidden>Der Film lässt sich hier gerade nicht abspielen. <a href="https://www.youtube.com/watch?v={f["youtube_id"]}" rel="noopener" data-track="video-youtube">Auf YouTube ansehen →</a></p>
     </figure>
+    <script>
+    document.querySelector('#video source').addEventListener('error', function () {{
+        document.getElementById('video-ersatz').hidden = false;
+    }});
+    </script>
 
     <p class="video-antwort">{f["antwort"]}{quelle}</p>
 

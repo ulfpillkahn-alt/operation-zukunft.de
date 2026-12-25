@@ -47,7 +47,7 @@
     --border-bright: #2a3a55;
     --text-primary: #e9edf6;
     --text-secondary: #93a0b6;
-    --text-dim: #5c6880;
+    --text-dim: #8391aa;    /* 25.12.2026 aufgehellt: mind. 4,5:1 auf allen Flächen */
 
     /* Akzente: ein kühles Cyan als Leitlicht, Amber nur als Signalfarbe */
     --accent: #4fd8ff;
@@ -2240,3 +2240,5 @@ nav.brotkrumen {
 .service-card p.service-body--fest { flex-grow: 0; margin-bottom: 1rem; }
 #pearl-harbor, #sputnik { scroll-margin-top: 5.5rem; }
 @media (max-width: 480px) { .kopf-kontakt .btn { width: 100%; justify-content: center; } }
+/* Ersatzhinweis, wenn eine Filmdatei nicht erreichbar ist */
+.video-ersatz { margin: 0.9rem 0 0; font-size: 1.05rem; }

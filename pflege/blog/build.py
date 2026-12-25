@@ -37,23 +37,26 @@ STIL += ("        article p a, article li a { color: var(--accent-cyan); text-de
          "    </style>\n")
 
 NAV = """<nav>
-    <a href="../index.html" class="nav-logo">OPERATION<span>::ZUKUNFT</span></a>
+    <a href="/" class="nav-logo">OPERATION<span>::ZUKUNFT</span></a>
     <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="Menü">☰</button>
     <ul class="nav-links">
-        <li><a href="../index.html#angebote">Angebote</a></li>
-        <li><a href="../index.html#themen">Themen</a></li>
-        <li><a href="../videos/">Videos</a></li>
-        <li><a href="../cluster.html">Das Cluster</a></li>
-        <li><a href="./">Blog</a></li>
-        <li><a href="../index.html#kontakt">Kontakt</a></li>
+        <li><a href="/#angebote" data-track="nav-angebot">Angebot</a></li>
+        <li><a href="/#ueber">Über mich</a></li>
+        <li><a href="/#themen" data-track="nav-themen">Themen</a></li>
+        <li><a href="/videos/" data-track="nav-videos">Videos</a></li>
+        <li><a href="/#publikationen">Buch &amp; Workbooks</a></li>
+        <li><a href="/#kontakt">Kontakt</a></li>
     </ul>
 </nav>"""
 
 FUSS = """<footer>
     <div class="footer-links">
-        <a href="../index.html#impressum">Impressum</a>
+        <a href="/#impressum">Impressum</a>
         <a href="../videos/">Videos</a>
         <a href="https://pillkahn.de/">Ein Projekt von Prof. Dr. Ulf Pillkahn</a>
+        <a href="/strategie-pakete.html" data-track="footer-pakete">Pakete 2027</a>
+        <a href="/cluster.html" data-track="footer-cluster">Das Cluster</a>
+        <a href="/blog/" data-track="footer-blog">Blog</a>
     </div>
     <p class="footer-copy">© 2026 Prof. Dr. Ulf Pillkahn · Operation Zukunft</p>
 </footer>"""
@@ -152,7 +155,7 @@ schreib(P("blog", "index.html"), seite(
     "Beiträge zu Corporate Foresight, Szenarioentwicklung, Innovationsmanagement und KI-Agenten "
     "von Prof. Dr. Ulf Pillkahn.",
     f"""<article>
-    <div class="article-meta"><a href="../index.html">← Startseite</a></div>
+    <div class="article-meta"><a href="/">← Startseite</a></div>
 
     <h1>Blog: Foresight, Szenarien und KI-Agenten</h1>
 
@@ -170,8 +173,8 @@ for f in os.listdir(P("blog")):
     t = lies(P("blog", f))
     if 'http-equiv="refresh"' in t:
         continue  # Weiterleitungsseiten (z. B. Video 19) erzeugt pflege/videos/build.py
-    t2 = (t.replace('<a href="../index.html#buch">Buch</a>', '<a href="../index.html#publikationen">Buch</a>')
-           .replace('href="../index.html#blog"', 'href="./"'))
+    t2 = (t.replace('<a href="/#buch">Buch</a>', '<a href="/#publikationen">Buch</a>')
+           .replace('href="/#blog"', 'href="./"'))
     if "track.js" not in t2:
         t2 = t2.replace("</body>", '<script src="../track.js?v=2026-11-12" defer></script>\n</body>', 1)
     if t2 != t:

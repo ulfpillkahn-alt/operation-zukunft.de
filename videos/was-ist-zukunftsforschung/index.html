@@ -254,7 +254,7 @@
     }
     </script>
 
-    <link rel="stylesheet" href="/style.css?v=2026-11-22">
+    <link rel="stylesheet" href="/style.css?v=2026-12-25">
 </head>
 <body>
 
@@ -268,14 +268,11 @@
     <a href="/" class="nav-logo">OPERATION<span>::ZUKUNFT</span></a>
     <button class="nav-toggle" aria-label="Menü öffnen" aria-expanded="false">☰</button>
     <ul class="nav-links">
-        <li><a href="/#angebote">Angebote</a></li>
-        <li><a href="/#themen" data-track="nav-themen">Themen</a></li>
-        <li><a href="/#leistungen">Beratung</a></li>
-        <li><a href="/#publikationen">Buch &amp; Workbooks</a></li>
+        <li><a href="/#angebote" data-track="nav-angebot">Angebot</a></li>
         <li><a href="/#ueber">Über mich</a></li>
+        <li><a href="/#themen" data-track="nav-themen">Themen</a></li>
         <li><a href="/videos/" aria-current="page" data-track="nav-videos">Videos</a></li>
-        <li><a href="/strategie-pakete.html" data-track="nav-pakete">Pakete 2027</a></li>
-        <li><a href="/cluster.html" data-track="nav-cluster">Das Cluster</a></li>
+        <li><a href="/#publikationen">Buch &amp; Workbooks</a></li>
         <li><a href="/#kontakt">Kontakt</a></li>
     </ul>
 </nav>
@@ -293,7 +290,13 @@
             <source src="https://pillkahn.de/media/zukunftsforschung-1080p.mp4" type="video/mp4">
             <track kind="subtitles" srclang="de" label="Deutsch" src="/videos/zukunftsforschung.de.vtt">
         </video>
+        <p class="video-ersatz" id="video-ersatz" hidden>Der Film lässt sich hier gerade nicht abspielen. <a href="https://www.youtube.com/watch?v=lWqYWYmL73A" rel="noopener" data-track="video-youtube">Auf YouTube ansehen →</a></p>
     </figure>
+    <script>
+    document.querySelector('#video source').addEventListener('error', function () {
+        document.getElementById('video-ersatz').hidden = false;
+    });
+    </script>
 
     <p class="video-antwort"><strong>Zukunftsforschung ist die wissenschaftliche Untersuchung möglicher, wahrscheinlicher und wünschbarer Zukünfte – mit dem Ziel, heute bessere Entscheidungen zu treffen.</strong> Zukünfte, im Plural: Es gibt nicht die eine Zukunft, die auf uns wartet. Das Video erklärt die drei Philosophien des Fachs (Vorhersagen, Erkunden, Gestalten), seine Grenzen und die Rolle von KI. <span class="video-quelle">(Definition: Prof. Dr. Ulf Pillkahn, in Anlehnung an Kreibich 2006)</span></p>
 
@@ -359,6 +362,9 @@
                 <a href="https://pillkahn.de/">Ein Projekt von Prof. Dr. Ulf Pillkahn</a>
                 <a href="/videos/" data-track="footer-videos">Videos</a>
                 <a href="/datenschutz.html" data-track="datenschutz">Datenschutz</a>
+                <a href="/strategie-pakete.html" data-track="footer-pakete">Pakete 2027</a>
+                <a href="/cluster.html" data-track="footer-cluster">Das Cluster</a>
+                <a href="/blog/" data-track="footer-blog">Blog</a>
                 <!-- THEMEN-LINKS --><a href="/foresight-mit-ki-agenten/" data-track="footer-thema">Foresight mit KI-Agenten</a><a href="/szenariotechnik/" data-track="footer-thema">Szenariotechnik</a><a href="/corporate-foresight/" data-track="footer-thema">Corporate Foresight</a><a href="/szenarioentwicklung-mit-ki/" data-track="footer-thema">Szenarioentwicklung mit KI</a><a href="/zukunftsforschung/" data-track="footer-thema">Zukunftsforschung</a><!-- /THEMEN-LINKS -->
             </div>
             <button class="impressum-toggle" aria-expanded="false" aria-controls="impressum">Impressum ▼</button>
