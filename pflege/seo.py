@@ -87,7 +87,7 @@ SITE = {
     "author": {"@id": PERSON_ID},
 }
 
-# Hauptangebot der Startseite (23.12.2026); Preise aus strategie-pakete.html
+# Hauptangebot der Startseite (23.12.2026)
 FAAS = {
     "@type": "Service",
     "@id": "https://operation-zukunft.de/#foresight-as-a-service",
@@ -100,11 +100,8 @@ FAAS = {
     "provider": {"@id": ORG_ID},
     "offers": [
         {"@type": "Offer", "name": "Strategie Light",
-         "url": "https://operation-zukunft.de/strategie-pakete.html",
-         "priceCurrency": "EUR",
-         "priceSpecification": {"@type": "PriceSpecification", "price": 4900,
-                                "priceCurrency": "EUR", "valueAddedTaxIncluded": False}},
-        # Preis auf Anfrage (Entscheidung 24.12.2026)
+         "url": "https://operation-zukunft.de/strategie-pakete.html"},
+        # Alle Preise auf Anfrage (Entscheidung 25.12.2026)
         {"@type": "Offer", "name": "Strategie Safari",
          "url": "https://operation-zukunft.de/strategie-pakete.html"},
         {"@type": "Offer", "name": "Strategie Navigator",
@@ -125,16 +122,6 @@ LEISTUNGEN = [
         "url": "https://operation-zukunft.de/#pearl-harbor",
         "areaServed": ["DE", "AT", "CH"],
         "provider": {"@id": ORG_ID},
-        "offers": {
-            "@type": "Offer",
-            "priceCurrency": "EUR",
-            "priceSpecification": {
-                "@type": "PriceSpecification",
-                "minPrice": 1500,
-                "priceCurrency": "EUR",
-                "valueAddedTaxIncluded": False,
-            },
-        },
     },
     {
         "@type": "Service",
@@ -202,7 +189,7 @@ PAUL_VIDEO = {
 SEITEN = [
     {"datei": "index.html", "pfad": "/", "title": "Foresight mit KI für Unternehmen | Operation Zukunft",
      "desc": ("Foresight as a Service: Ihre eigene Zukunftsabteilung, ohne eine aufzubauen. "
-              "Marktbeobachtung, Szenarien und Strategietest ab 4.900 € zzgl. USt."),
+              "Marktbeobachtung, Szenarien und Strategietest für Entscheider im Mittelstand."),
      "og": "website", "bild": HERO, "art": "start"},
     {"datei": "cluster.html", "pfad": "/cluster.html", "title": None,
      "desc": ("Fünf Mac Minis, fünf KI-Agenten: Recherche, Szenarien und Veröffentlichung im "

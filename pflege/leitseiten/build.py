@@ -104,12 +104,6 @@ LEISTUNGEN_ZUSATZ = [
         "url": DOMAIN + "/strategie-pakete.html",
         "areaServed": "DE",
         "provider": {"@id": seo.ORG_ID},
-        "offers": {
-            "@type": "AggregateOffer",
-            "priceCurrency": "EUR",
-            "lowPrice": 4900,
-            "offerCount": 3,
-        },
     },
     {
         "@type": "Service",

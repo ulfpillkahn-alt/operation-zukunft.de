@@ -1,5 +1,13 @@
 # Changelog operation-zukunft.de
 
+## 2026-12-25 – Alle Preise auf Anfrage
+
+Rollback: `git revert` des Commits „Alle Preise auf Anfrage“.
+
+- Entscheidung von Prof, ersetzt die vom 24.12.: Auch Strategie Light und der Orientierungsworkshop stehen auf „Preis auf
+  Anfrage“ (Start- und Paketseite, Leitseiten, Beschreibungen, Strukturdaten, `llms.txt`).
+- Nur das Agenten-Angebot (Sputnik) soll einen Preis tragen; bis Prof ihn nennt, bleibt es bei „Preis auf Anfrage“.
+
 ## 2026-12-25 – Buchseite und Referenzen
 
 Rollback: `git revert` des Commits „Bücher auf eigener Seite, Referenzen“.
