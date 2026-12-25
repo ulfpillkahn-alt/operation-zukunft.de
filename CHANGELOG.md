@@ -1,5 +1,10 @@
 # Changelog operation-zukunft.de
 
+## 2026-12-25 – Umsatzsteuer: Hinweis nach § 19 UStG
+
+- Statt „zzgl. USt.“ steht beim Orientierungsworkshop „umsatzsteuerfrei gemäß § 19 UStG“ (Angabe von Prof: Kleinunternehmer,
+  solange der Umsatz unter 25.000 € bleibt). Endet die Regelung, alle Stellen mit „§ 19 UStG“ wieder ändern.
+
 ## 2026-12-25 – Preise auf Anfrage, nur der Workshop mit Preis
 
 Rollback: `git revert` der Commits „Orientierungsworkshop wieder ab 1.500 €“ und „Alle Preise auf Anfrage“.

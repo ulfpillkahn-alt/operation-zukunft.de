@@ -129,7 +129,6 @@ LEISTUNGEN = [
                 "@type": "PriceSpecification",
                 "minPrice": 1500,
                 "priceCurrency": "EUR",
-                "valueAddedTaxIncluded": False,
             },
         },
     },
