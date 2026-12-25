@@ -25,7 +25,7 @@
     <meta name="robots" content="index, follow">
 
 
-    <link rel="stylesheet" href="style.css?v=2026-12-25">
+    <link rel="stylesheet" href="style.css?v=2026-12-25b">
     <!-- Strukturdaten: von Hand gepflegt (nicht in pflege/seo.py, weil der
          vorgegebene Title länger als 60 Zeichen ist). Person, Organisation
          und Website wie auf den übrigen Seiten, dazu der Service mit Katalog. -->
@@ -196,7 +196,7 @@
         <p class="sp-einleitung reveal">Drei Pakete für 2027: vom kompakten Check in drei Monaten bis zum Jahresprozess mit Blick auf Europa, China und Nordamerika. Sie brauchen keine Methodenkenntnis – Sie bringen Ihre Fragen mit.</p>
         <div class="sp-aktionen reveal">
             <a href="#sp-vergleich" class="btn btn-primary" data-track="sp-vergleichen">Pakete vergleichen ↓</a>
-            <a href="tel:+4915236191599" class="btn btn-outline" data-track="sp-erstgespraech">20 Minuten Erstgespräch</a>
+            <a href="tel:+4915236191599" class="btn btn-outline" data-anfrage="20 Minuten Erstgespräch" data-track="sp-erstgespraech">20 Minuten Erstgespräch</a>
         </div>
         <p class="sp-bw-zeile reveal" data-bw>Black Week: Bei Zusage bis 18. Dezember 2026 gibt es eine Zugabe. Details beim Paketvergleich.</p>
     </div>
@@ -377,7 +377,7 @@
                     <div class="sp-zeile sp-zeile--bw" data-bw><dt>Black-Week-Zugabe</dt><dd>Scout 3 Monate länger</dd></div>
                 </dl>
                 <p class="sp-upgrade">Upgrade: Wechseln Sie bis 31.03.2027 zu Strategie Safari, werden 4.900 € voll angerechnet.</p>
-                <a href="mailto:info@operation-zukunft.de?subject=Anfrage%20Strategie%20Light%202027&amp;body=Worum%20geht%20es%3F%0D%0A%0D%0A%0D%0AZeitrahmen%3A%0D%0A%0D%0ATelefon%20f%C3%BCr%20R%C3%BCckfragen%20(optional)%3A%0D%0A" class="btn btn-outline" data-track="paket-light">Strategie Light anfragen →</a>
+                <a href="mailto:info@operation-zukunft.de?subject=Anfrage%20Strategie%20Light%202027&amp;body=Worum%20geht%20es%3F%0D%0A%0D%0A%0D%0AZeitrahmen%3A%0D%0A%0D%0ATelefon%20f%C3%BCr%20R%C3%BCckfragen%20(optional)%3A%0D%0A" class="btn btn-outline" data-anfrage="Strategie Light" data-track="paket-light">Strategie Light anfragen →</a>
             </article>
 
             <!-- Strategie Safari (empfohlen) -->
@@ -398,7 +398,7 @@
                     <div class="sp-zeile"><dt>Ergebnis</dt><dd>Strategischer Masterplan, heute + 5 Jahre (Übergabe im Dezember)</dd></div>
                     <div class="sp-zeile sp-zeile--bw" data-bw><dt>Black-Week-Zugabe</dt><dd>Scout Januar–März 2028 zur Begleitung der Umsetzung, plus 1 Sparring</dd></div>
                 </dl>
-                <a href="mailto:info@operation-zukunft.de?subject=Anfrage%20Strategie%20Safari%202027&amp;body=Worum%20geht%20es%3F%0D%0A%0D%0A%0D%0AZeitrahmen%3A%0D%0A%0D%0ATelefon%20f%C3%BCr%20R%C3%BCckfragen%20(optional)%3A%0D%0A" class="btn btn-primary" data-track="paket-safari">Strategie Safari anfragen →</a>
+                <a href="mailto:info@operation-zukunft.de?subject=Anfrage%20Strategie%20Safari%202027&amp;body=Worum%20geht%20es%3F%0D%0A%0D%0A%0D%0AZeitrahmen%3A%0D%0A%0D%0ATelefon%20f%C3%BCr%20R%C3%BCckfragen%20(optional)%3A%0D%0A" class="btn btn-primary" data-anfrage="Strategie Safari" data-track="paket-safari">Strategie Safari anfragen →</a>
             </article>
 
             <!-- Strategie Navigator -->
@@ -418,7 +418,7 @@
                     <div class="sp-zeile"><dt>Ergebnis</dt><dd>Strategischer Masterplan plus Roadmaps und Szenariofilme zum Hauptset</dd></div>
                     <div class="sp-zeile sp-zeile--bw" data-bw><dt>Black-Week-Zugabe</dt><dd>Roadmaps inklusive</dd></div>
                 </dl>
-                <a href="mailto:info@operation-zukunft.de?subject=Anfrage%20Strategie%20Navigator%202027&amp;body=Worum%20geht%20es%3F%0D%0A%0D%0A%0D%0AZeitrahmen%3A%0D%0A%0D%0ATelefon%20f%C3%BCr%20R%C3%BCckfragen%20(optional)%3A%0D%0A" class="btn btn-outline" data-track="paket-navigator">Strategie Navigator anfragen →</a>
+                <a href="mailto:info@operation-zukunft.de?subject=Anfrage%20Strategie%20Navigator%202027&amp;body=Worum%20geht%20es%3F%0D%0A%0D%0A%0D%0AZeitrahmen%3A%0D%0A%0D%0ATelefon%20f%C3%BCr%20R%C3%BCckfragen%20(optional)%3A%0D%0A" class="btn btn-outline" data-anfrage="Strategie Navigator" data-track="paket-navigator">Strategie Navigator anfragen →</a>
             </article>
         </div>
         <p class="sp-mandate reveal">Für 2027 nehme ich höchstens fünf Jahresmandate an (Safari oder Navigator).</p>
@@ -468,6 +468,26 @@
         <div class="contact-inner">
             <h2 class="section-title reveal">Welches Paket passt zu Ihnen?</h2>
             <p class="sp-anfrage-text reveal">Unsicher? 20 Minuten am Telefon klären das.</p>
+            <!-- Anfrageformular: anfrage.js blendet es ein, sobald anfrage.operation-zukunft.de antwortet -->
+            <form id="anfrage" class="anfrage" hidden>
+                <div class="anfrage-raster">
+                    <label>Name <input type="text" name="name" autocomplete="name" maxlength="120" required></label>
+                    <label>E-Mail <input type="email" name="email" autocomplete="email" maxlength="200" required></label>
+                    <label>Telefon, wenn ich Sie anrufen soll <input type="tel" name="telefon" autocomplete="tel" maxlength="60"></label>
+                    <label>Worum geht es? <select name="thema">
+                        <option>20 Minuten Erstgespräch</option>
+                        <option>Strategie Light</option>
+                        <option>Strategie Safari</option>
+                        <option>Strategie Navigator</option>
+                        <option>Etwas anderes</option>
+                    </select></label>
+                </div>
+                <label>Ihre Frage oder Ihr Terminwunsch <textarea name="nachricht" rows="4" maxlength="4000"></textarea></label>
+                <label class="anfrage-falle" aria-hidden="true">Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+                <button type="submit" class="btn btn-primary" data-track="anfrage-senden">Anfrage senden</button>
+                <p class="anfrage-status" role="status" aria-live="polite"></p>
+                <p class="anfrage-hinweis">Ich nutze Ihre Angaben nur, um Ihnen zu antworten. <a href="datenschutz.html">Datenschutz</a></p>
+            </form>
             <div class="kontakt-direkt">
                 <p class="kontakt-direkt-intro">Lieber direkt? Rufen Sie an oder schreiben Sie mir.</p>
                 <div class="kontakt-direkt-grid">
@@ -482,7 +502,7 @@
                             <a class="kontakt-direkt-wert" href="mailto:info@operation-zukunft.de?subject=Anfrage%20Strategie-Pakete%202027&amp;body=Worum%20geht%20es%3F%0D%0A%0D%0A%0D%0AZeitrahmen%3A%0D%0A%0D%0ATelefon%20f%C3%BCr%20R%C3%BCckfragen%20(optional)%3A%0D%0A" data-track="mail-direkt">info@operation-zukunft.de</a>
                             <button type="button" class="kontakt-kopieren" data-copy="info@operation-zukunft.de" data-track="mail-kopieren">Adresse kopieren</button>
                         </span>
-                        <p class="kontakt-direkt-hinweis">Öffnet sich kein Mailprogramm? Adresse kopieren und in Ihr Postfach einfügen.</p>
+                        <p class="kontakt-direkt-hinweis" data-ohne-formular>Öffnet sich kein Mailprogramm? Adresse kopieren und in Ihr Postfach einfügen.</p>
                         <span class="kontakt-kopiert-status" role="status" aria-live="polite"></span>
                     </div>
                 </div>
@@ -529,6 +549,7 @@
 <script src="posts.js"></script>
 <!-- Seitenverhalten -->
 <script src="main.js?v=2026-11-12"></script>
+<script src="anfrage.js" defer></script>
 <!-- Besucherzähler (eigener Zähler auf pillkahn.de, siehe track.js) -->
 <script src="track.js?v=2026-11-15" defer></script>
 <!-- Black-Week-Aktion: blendet [data-bw] ab 19.12.2026 aus, [data-bw-nach] ein -->

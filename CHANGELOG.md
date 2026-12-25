@@ -1,5 +1,17 @@
 # Changelog operation-zukunft.de
 
+## 2026-12-25 – Prüfbericht, Teil 2: Angebot zuerst, Anfrageformular
+
+Rollback: `git revert` des Commits „Prüfbericht Teil 2: Angebot zuerst, Anfrageformular“.
+
+- Kopf der Startseite: Nutzen, Zielgruppe, Kundenfrage aus dem Film, „ab 4.900 €“, Erstgespräch; rechts der Film.
+  Die fünf Schritte stehen unter den Paketen („So läuft es“), der Orientierungsworkshop als kleiner Einstieg darüber.
+- Anfrageformular (`anfrage.js`) auf Start- und Paketseite. Empfänger ist `anfrage.operation-zukunft.de/anfrage.php` (All-Inkl); solange
+  er nicht antwortet, bleibt das Formular unsichtbar und Telefon und Mail gelten.
+- `datenschutz.html`: Abschnitt 4 um das Formular ergänzt (bitte gegenlesen).
+- Buch „The Automated Future“ und Workbook 01 stehen vorn; „Flipped Foresight“ als Satz mit Link zum Paper;
+  die angekündigten Workbooks 02 und 04 sind entfernt. Startseite insgesamt kürzer.
+
 ## 2026-12-25 – Prüfbericht, Teil 1: Technik und Einheitlichkeit
 
 Rollback: `git revert` des Commits „Prüfbericht Teil 1: Technik, Menü, Kontrast“.
