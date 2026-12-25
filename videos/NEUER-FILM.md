@@ -10,7 +10,7 @@ und die Angaben unten mitgeben. Der Skill legt den Datensatz an, baut, prüft un
 | Titel (kurz, für H1 und Menü) | Was ist Zukunftsforschung? | Arbeitstitel steht in `pflege/videos/reihe.json` |
 | Voller Name (für VideoObject und Sitemap) | Was ist Zukunftsforschung? Methoden, Grenzen und die Rolle von KI | |
 | YouTube-ID | `lWqYWYmL73A` | erst nach dem Upload bekannt |
-| mp4 auf pillkahn.de | `https://pillkahn.de/media/zukunftsforschung-1080p.mp4` | per FTP nach `/media/` auf All-Inkl, nicht ins Repo (GitHub-Grenze 100 MB) |
+| mp4 | `https://operation-zukunft.de/videos/zukunftsforschung-1080p.mp4` | ins Repo nach `videos/`, vorher auf höchstens 50 MB verkleinern (H.264, CRF 29, faststart; GitHub-Grenze 100 MB) |
 | Poster (JPG, 16:9, mind. 1280×720) | `videos/zukunftsforschung-poster.jpg` | kommt ins Repo |
 | Untertitel (WebVTT, Deutsch) | `videos/zukunftsforschung.de.vtt` | kommt ins Repo |
 | Kapitel mit Zeitmarken | 0:00 Was ist Zukunftsforschung? · 0:37 Woher das Fach kommt · … | wie in der YouTube-Beschreibung |

@@ -10,7 +10,8 @@ Rollback: `git revert` des Commits „Prüfbericht Teil 1: Technik, Menü, Kontr
 - Interne Links zeigen auf `/` statt `index.html` (GitHub Pages kann keine 301-Regel und kein HSTS setzen).
 - `cluster.html` durchgehend „Sie“; ScMI-Link berichtigt.
 - Videoseiten: Hinweis mit YouTube-Link, wenn die mp4 nicht lädt.
-- Offen: `pillkahn.de/media/zukunftsforschung-1080p.mp4` fehlt auf dem Server (404).
+- Film „Was ist Zukunftsforschung?“ liegt jetzt im Repo (`videos/zukunftsforschung-1080p.mp4`, 51 MB, aus dem
+  Original mit 250 MB neu codiert) statt auf pillkahn.de, wo die Datei fehlte.
 
 ## 2026-12-24 – Preise: nur noch Strategie Light beziffert
 
