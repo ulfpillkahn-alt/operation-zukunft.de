@@ -6,7 +6,7 @@ Rollback: `git revert` des Commits „Bücher auf eigener Seite, Referenzen“.
 
 - Neu: `buecher.html` mit vier Büchern und den Workbooks 01, 02 und 04. Der Buchteil der Startseite entfällt;
   dort bleibt der Absatz unter „Über mich“ (`#publikationen`) mit Link. Menüpunkt „Bücher“ auf allen Seiten.
-- Referenzzeile auf Start- und Paketseite: mehr als zehn Foresight-Projekte, unter anderem bei Audi (Angabe von Prof).
+- Referenzzeile auf Start- und Paketseite: mehr als zehn Foresight-Projekte, unter anderem „Mobilität 2035“ bei Audi, 2022 (Angabe von Prof).
 - Das gespiegelte „FLIPPED“ auf dem Cover ist Absicht.
 
 ## 2026-12-25 – Prüfbericht, Teil 2: Angebot zuerst, Anfrageformular
