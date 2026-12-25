@@ -11,6 +11,7 @@ Prof. Dr. Ulf Pillkahn ist Professor an der FOM Hochschule (Innovations- und Tec
 - [Foresight as a Service](https://operation-zukunft.de/#angebote): Marktbeobachtung, Szenarien und Strategietest in drei Paketen, Preise auf Anfrage
 - [Orientierungsworkshop: KI für Innovation und Foresight](https://operation-zukunft.de/#pearl-harbor): ab 1.500 € (umsatzsteuerfrei gemäß § 19 UStG), halb- oder ganztägig
 - [KI-Agenten für Innovation und Foresight](https://operation-zukunft.de/#sputnik): Aufbau als Projekt, Betrieb als monatlicher Service
+- [Foresight-Agent](https://operation-zukunft.de/foresight-agent.html): eigener Agent für eine Branche in Deutschland, tägliche Beobachtung, monatlicher Bericht mit vier Szenarien, ab 295 € pro Monat, 5 Pilotplätze
 - [Szenarien als Film](https://operation-zukunft.de/szenariofilme.html): vier Szenarien, vier Kurzfilme, ein direkter Vergleich
 
 ## Leitseiten

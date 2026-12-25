@@ -1,5 +1,12 @@
 # Changelog operation-zukunft.de
 
+## 2026-12-25 – Flyer „Foresight-Agent“
+
+Rollback: `git revert` des Commits „Flyer Foresight-Agent“.
+
+- Neue Seite `foresight-agent.html` mit dem ganzen Flyer; Kurzfassung unter dem Film auf der Startseite.
+- Preis „ab 295 € pro Monat“ steht an drei Stellen: `foresight-agent.html`, `index.html`, `llms.txt`.
+
 ## 2026-12-25 – Umsatzsteuer: Hinweis nach § 19 UStG
 
 - Statt „zzgl. USt.“ steht beim Orientierungsworkshop „umsatzsteuerfrei gemäß § 19 UStG“ (Angabe von Prof: Kleinunternehmer,

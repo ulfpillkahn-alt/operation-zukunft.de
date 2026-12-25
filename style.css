@@ -2323,3 +2323,43 @@ nav.brotkrumen {
 .buch-gruppe { font-family: var(--font-display); font-size: 1.35rem; font-weight: 700; margin: 4rem 0 0; }
 .buchseite .book-grid, .buchseite .workbooks-grid { margin-top: 1.6rem; }
 #publikationen { scroll-margin-top: 7rem; }
+
+/* ---------- Flyer „Foresight-Agent“ (25.12.2026) ----------
+   .flyer-zettel: angepinnte Kurzfassung auf der Startseite
+   .flyer:        ganzer Flyer auf foresight-agent.html */
+.kopf-rechts { min-width: 0; }
+.flyer-reihe { display: grid; grid-template-columns: minmax(0, 1fr) 236px; gap: 1.6rem; align-items: center; margin-top: 2.6rem; }
+.flyer-ruf { margin: 0; font-family: var(--font-display); font-weight: 700; font-size: 1.6rem; line-height: 1.22; color: var(--text-primary); }
+.flyer-zettel { position: relative; display: block; padding: 1.3rem 1rem 1rem; background: #f6a823; color: #0b1a2e; text-decoration: none; transform: rotate(-3.5deg); box-shadow: 0 18px 34px rgba(0, 0, 0, 0.45); transition: transform 0.25s ease; }
+.flyer-zettel:hover, .flyer-zettel:focus-visible { transform: rotate(-1deg) scale(1.02); }
+.flyer-pin { position: absolute; top: -8px; left: 50%; width: 18px; height: 18px; margin-left: -9px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #ff8a9a, #c8102e 60%, #7d0a1d); box-shadow: 2px 5px 6px rgba(0, 0, 0, 0.4); }
+.flyer-titel { display: block; margin-bottom: 0.5rem; font-family: var(--font-display); font-weight: 700; font-size: 1.5rem; line-height: 1.1; }
+.flyer-zettel img, .flyer img { display: block; width: 100%; height: auto; }
+.flyer-zettel picture { display: block; margin-bottom: 0.4rem; }
+.flyer-punkt { display: block; padding: 0.35rem 0; border-bottom: 1px solid rgba(11, 26, 46, 0.4); font-size: 0.86rem; font-weight: 600; }
+.flyer-preis { display: block; margin-top: 0.6rem; font-size: 0.82rem; font-weight: 600; }
+.flyer-preis strong { font-family: var(--font-display); font-size: 1.5rem; }
+.flyer-fuss { display: block; margin-top: 0.3rem; font-size: 0.82rem; font-weight: 600; line-height: 1.4; }
+.flyer { max-width: 560px; margin: 0 auto; padding: 1.9rem; background: #f6a823; color: #0b1a2e; }
+.flyer h1 { margin: 0 0 1.1rem; font-family: var(--font-display); font-size: clamp(2.1rem, 9vw, 3.1rem); line-height: 1.05; color: inherit; }
+.flyer h2 { margin: 1.3rem 0 0.9rem; font-family: var(--font-display); font-size: clamp(1.5rem, 6vw, 2.05rem); line-height: 1.14; color: inherit; }
+.flyer p { margin: 0 0 1rem; color: inherit; line-height: 1.5; }
+.flyer .flyer-bildtext { margin-top: 0.5rem; font-size: 0.82rem; }
+.flyer ul { list-style: none; margin: 0 0 1rem; padding: 0; border-top: 1px solid rgba(11, 26, 46, 0.5); }
+.flyer li { padding: 0.55rem 0; border-bottom: 1px solid rgba(11, 26, 46, 0.5); font-weight: 600; }
+.flyer-kasse { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 0; border-top: 3px solid #0b1a2e; }
+.flyer .flyer-betrag { margin: 0; font-weight: 600; font-size: 0.92rem; }
+.flyer-betrag strong { display: block; font-family: var(--font-display); font-size: 2.3rem; line-height: 1.1; }
+.flyer-knopf { padding: 0.95rem 1.3rem; border-radius: 3px; background: #0b1a2e; color: #fff; font-weight: 600; text-decoration: none; }
+.flyer-knopf:hover, .flyer-knopf:focus-visible { background: #1b3153; }
+.flyer .flyer-klein { margin: 0; font-size: 0.82rem; }
+.flyer-klein a { color: inherit; }
+@media (max-width: 480px) {
+    .flyer-reihe { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+    .flyer-zettel { width: 236px; margin: 0 auto; }
+    .flyer { padding: 1.3rem; }
+    .flyer-knopf { width: 100%; text-align: center; }
+}
+@media (prefers-reduced-motion: reduce) { .flyer-zettel { transition: none; } }
+/* Die Randabdunklung läge sonst auf dem orangen Flyer */
+body:has(.flyer) .vignette { display: none; }

@@ -27,7 +27,7 @@ import sys
 BASIS = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMAIN = "https://operation-zukunft.de"
 HEUTE = "2026-12-25"
-CSS_VERSION = "2026-12-25c"
+CSS_VERSION = "2026-12-25d"
 
 # ------------------------------------------------------------------ Kanon
 PERSON_ID = "https://pillkahn.de/#person"
@@ -209,6 +209,11 @@ SEITEN = [
      "desc": ("The Automated Future, Flipped Foresight, Trends und Szenarien, Die Weisheit der "
               "Roulettekugel: Bücher und Workbooks zu Foresight mit KI."),
      "og": "website", "bild": HERO, "art": "seite", "erwaehnt": list(BUCH)},
+    {"datei": "foresight-agent.html", "pfad": "/foresight-agent.html",
+     "title": "Foresight-Agent für Ihre Branche | Operation Zukunft",
+     "desc": ("Ihr eigener Foresight-Agent: tägliche Umfeldbeobachtung, jeden Monat vier neue "
+              "Szenarien und Implikationen für Ihre Strategie, geprüft."),
+     "og": "website", "bild": HERO, "art": "seite"},
     {"datei": "szenariofilme.html", "pfad": "/szenariofilme.html", "title": None,
      "desc": ("Szenarien als Film: vier Zukünfte, vier kurze Filme, ein direkter Vergleich. "
               "Für Strategieworkshops, Führungskreise und interne Kommunikation."),
