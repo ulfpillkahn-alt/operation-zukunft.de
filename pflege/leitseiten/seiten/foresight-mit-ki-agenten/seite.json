@@ -9,10 +9,15 @@
   "kurztitel": "Foresight mit KI-Agenten",
   "antwort": "Foresight mit KI-Agenten bedeutet, dass spezialisierte KI-Agenten die laufende Informationsarbeit der strategischen Vorausschau übernehmen: Sie durchsuchen Quellen, belegen Signale, verdichten sie zu Themen und entwerfen Szenarien. Menschen legen die Fragen fest, bewerten die Ergebnisse und entscheiden. So wird aus dem einmaligen Foresight-Projekt ein dauerhafter Betrieb, der Veränderungen früher sichtbar macht.",
   "veroeffentlicht": "2026-11-22",
-  "stand": "2026-11-22",
+  "stand": "2026-12-26",
   "karte": "Was KI-Agenten im Foresight-Prozess übernehmen, was beim Menschen bleibt und wie der Einstieg gelingt.",
   "leistungen": ["workshop", "agenten"],
   "buecher": ["the-automated-future"],
+  "video": {
+    "slug": "was-ist-zukunftsforschung",
+    "text": "Was KI in der Zukunftsforschung leistet und warum der Mensch auswählt und entscheidet, erklärt das Video im Kapitel „Die Rolle von KI“. Es dauert knapp sechs Minuten und hat Untertitel und ein Transkript.",
+    "linktext": "Video „Was ist Zukunftsforschung?“ ansehen"
+  },
   "faq": [
     ["Was sind KI-Agenten im Foresight?",
      "KI-Agenten im Foresight sind Systeme, die einen Beobachtungs- oder Analyseauftrag eigenständig und wiederholt abarbeiten. Sie durchsuchen Quellen, belegen Signale, bündeln sie zu Themen und entwerfen Szenarien. Die Fragen stellt der Mensch, und er entscheidet, was aus den Ergebnissen folgt."],

@@ -31,6 +31,8 @@ import json
 import os
 import re
 import sys
+from datetime import datetime
+from zoneinfo import ZoneInfo
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(HIER))
@@ -216,6 +218,13 @@ SERIE_KURZ = {"@type": "CreativeWorkSeries", "@id": REIHE_ID,
               "name": REIHE["name"], "url": UEBERSICHT_URL}
 
 
+def zeitpunkt(tag):
+    """Google verlangt beim uploadDate Uhrzeit und Zeitzone. Bekannt ist nur der Tag, daher Tagesbeginn in Berlin."""
+    if tag.startswith("{{"):
+        return tag
+    return datetime.fromisoformat(tag).replace(tzinfo=ZoneInfo("Europe/Berlin")).isoformat()
+
+
 def video_objekt(f):
     url = f["url"]
     starts = [k[0] for k in f["kapitel"]]
@@ -230,7 +239,7 @@ def video_objekt(f):
         "name": f["name"],
         "description": f["beschreibung"],
         "thumbnailUrl": DOMAIN + f["poster"],
-        "uploadDate": f["upload_date"],
+        "uploadDate": zeitpunkt(f["upload_date"]),
         "duration": iso_dauer(f["dauer_sekunden"]),
         "contentUrl": f["mp4"],
         "embedUrl": f"https://www.youtube.com/embed/{f['youtube_id']}",
@@ -555,7 +564,7 @@ def video_sitemap():
               f'      <video:content_loc>{f["mp4"]}</video:content_loc>',
               f'      <video:player_loc>https://www.youtube.com/embed/{f["youtube_id"]}</video:player_loc>',
               f'      <video:duration>{f["dauer_sekunden"]}</video:duration>',
-              f'      <video:publication_date>{f["upload_date"]}</video:publication_date>',
+              f'      <video:publication_date>{zeitpunkt(f["upload_date"])}</video:publication_date>',
               '      <video:family_friendly>yes</video:family_friendly>',
               '    </video:video>',
               '  </url>']
@@ -598,6 +607,10 @@ def llms(t):
 
 def startseite(t):
     f = max(VEROEFFENTLICHT, key=lambda f: f["upload_date"])
+    # Jeder Film braucht einen direkten Link von der Startseite, sonst nimmt Google die Seite kaum auf.
+    weitere = " · ".join(f'<a href="videos/{x["slug"]}/" data-track="start-video-weitere">{e(x["titel"])}</a> '
+                         f'({mmss(x["dauer_sekunden"])} Min.)' for x in VEROEFFENTLICHT if x is not f)
+    weitere = f"\n                <p>Weitere Folgen: {weitere}</p>" if weitere else ""
     block = f"""<!-- MEDIATHEK:START (generiert von pflege/videos/build.py, nicht von Hand ändern) -->
 <section id="videos" class="mediathek-teaser">
     <div class="section-full">
@@ -611,7 +624,7 @@ def startseite(t):
             <div class="mediathek-teaser-text">
                 <p class="mediathek-teaser-neu">Neueste Folge · {mmss(f["dauer_sekunden"])} Min.</p>
                 <h3><a href="videos/{f["slug"]}/" data-track="start-video-titel">{e(f["titel"])}</a></h3>
-                <p>{e(f["karte"])}</p>
+                <p>{e(f["karte"])}</p>{weitere}
                 <a href="videos/" class="btn btn-outline" data-track="start-mediathek">Alle Videos der Reihe →</a>
             </div>
         </div>

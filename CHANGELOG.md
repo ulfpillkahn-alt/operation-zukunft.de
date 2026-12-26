@@ -1,5 +1,15 @@
 # Changelog operation-zukunft.de
 
+## 2026-12-26 – Filmseiten besser verlinkt
+
+Rollback: `git revert` des Commits „Filmseiten besser verlinkt“.
+
+- Anlass: `/videos/` und zwei der drei Filmseiten standen nicht im Google-Index.
+- Startseite: Der Abschnitt „Foresight erklärt“ verlinkt jetzt alle Filme direkt, nicht nur den neuesten.
+- Videohinweise in drei weiteren Leitseiten: `corporate-foresight` (Pearl-Harbor-Effekt),
+  `szenarioentwicklung-mit-ki` (Foresight mit Szenarien), `foresight-mit-ki-agenten` (Was ist Zukunftsforschung?).
+- `uploadDate` und `publication_date` mit Uhrzeit und Zeitzone (Warnung in der Search Console).
+
 ## 2026-12-26 – Reste der Black-Week-Aktion entfernt
 
 - `strategie-pakete.html`: abgelaufene Hinweise und Zugaben gelöscht, Roadmaps im Navigator fest „nach Absprache“.

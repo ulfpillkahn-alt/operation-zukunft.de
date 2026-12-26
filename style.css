@@ -1469,6 +1469,7 @@ nav.brotkrumen {
 .mediathek-teaser-text h3 a { color: var(--text-primary); text-decoration: none; }
 .mediathek-teaser-text h3 a:hover { color: var(--accent); }
 .mediathek-teaser-text p { color: var(--text-secondary); margin-bottom: 1.4rem; }
+.mediathek-teaser-text p a { color: var(--accent); }
 @media (max-width: 800px) {
     .mediathek-teaser-grid { grid-template-columns: 1fr; gap: 1.4rem; }
 }

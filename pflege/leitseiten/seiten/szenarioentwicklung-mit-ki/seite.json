@@ -14,7 +14,7 @@
   "kurztitel": "Szenarioentwicklung mit KI",
   "antwort": "Szenarioentwicklung mit KI nutzt Sprachmodelle und KI-Agenten, um Einflussfaktoren zu sammeln, ihre Ausprägungen zu beschreiben, Kombinationen auf Widersprüche zu prüfen und Szenarien auszuformulieren. Was im klassischen Verfahren Wochen bis Monate dauert, liegt in Stunden bis Tagen als Rohmaterial vor. Auswahl, Bewertung und die Schlüsse für die Strategie bleiben Aufgabe des Führungsteams.",
   "veroeffentlicht": "2026-11-22",
-  "stand": "2026-11-22",
+  "stand": "2026-12-26",
   "karte": "Was KI an der Szenarioarbeit ändert: der Ablauf Schritt für Schritt, ein Überblick über Tools und die Grenzen.",
   "leistungen": [
     "pakete",
@@ -23,6 +23,11 @@
   "buecher": [
     "trends-und-szenarien"
   ],
+  "video": {
+    "slug": "foresight-mit-szenarien",
+    "text": "Den ganzen Szenarioprozess von der Fokusfrage bis zum Test der Strategie zeigt das Video am Beispiel der VISEON AG. Es dauert gut sieben Minuten und hat Kapitel, Untertitel und ein Transkript.",
+    "linktext": "Video „Foresight mit Szenarien“ ansehen"
+  },
   "faq": [
     [
       "Kann KI Szenarien entwickeln?",

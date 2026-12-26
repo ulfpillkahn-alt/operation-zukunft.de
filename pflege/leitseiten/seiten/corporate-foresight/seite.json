@@ -10,10 +10,15 @@
   "kurztitel": "Corporate Foresight",
   "antwort": "Corporate Foresight ist die strategische Vorausschau im Unternehmen: ein dauerhafter Prozess, der Veränderungen im Umfeld früh erkennt, mögliche Zukünfte durchdenkt und daraus Entscheidungen ableitet. Corporate Foresight liefert keine Vorhersage, sondern Orientierung unter Unsicherheit. KI übernimmt dabei zunehmend das Beobachten und Verdichten; Urteil und Entscheidung bleiben beim Menschen.",
   "veroeffentlicht": "2026-11-22",
-  "stand": "2026-11-22",
+  "stand": "2026-12-26",
   "karte": "Definition, Prozess und Einführung im Unternehmen: was KI übernimmt und was beim Menschen bleibt.",
   "leistungen": ["pakete", "workshop"],
   "buecher": ["the-automated-future"],
+  "video": {
+    "slug": "pearl-harbor-effekt",
+    "text": "Was passiert, wenn Signale vorliegen und niemand sie zusammenführt, zeigt das Video am Angriff auf Pearl Harbor 1941. Es dauert gut vier Minuten und hat Kapitel, Untertitel und ein Transkript.",
+    "linktext": "Video „Der Pearl-Harbor-Effekt“ ansehen"
+  },
   "faq": [
     ["Was ist der Unterschied zwischen Corporate Foresight und Strategic Foresight?",
      "Strategic Foresight bezeichnet die strategische Vorausschau allgemein, auch bei Staaten, Verbänden und öffentlichen Einrichtungen. Corporate Foresight meint dieselbe Arbeit im Unternehmen und richtet sie auf Geschäft, Wettbewerb und Strategie aus. In der Praxis werden beide Begriffe oft gleich verwendet."],

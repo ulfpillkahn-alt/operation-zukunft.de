@@ -209,7 +209,7 @@ for datei in ["sitemap.xml", "video-sitemap.xml"]:
                     k = vo[1]
                     if k["contentUrl"] != g("content_loc"):
                         F(f"video-sitemap.xml: content_loc ≠ contentUrl ({loc})")
-                    if k["uploadDate"] != g("publication_date")[:10]:
+                    if k["uploadDate"] != g("publication_date"):
                         F(f"video-sitemap.xml: publication_date ≠ uploadDate ({loc})")
 
 # ------------------------------------------------------------ 4. robots.txt
