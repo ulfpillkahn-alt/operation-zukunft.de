@@ -1,5 +1,10 @@
 # Changelog operation-zukunft.de
 
+## 2026-12-26 – Reste der Black-Week-Aktion entfernt
+
+- `strategie-pakete.html`: abgelaufene Hinweise und Zugaben gelöscht, Roadmaps im Navigator fest „nach Absprache“.
+- `aktion.js` und die zugehörigen Stile entfernt. Die sichtbare Seite ist unverändert.
+
 ## 2026-12-25 – Flyer „Foresight-Agent“
 
 Rollback: `git revert` des Commits „Flyer Foresight-Agent“.
