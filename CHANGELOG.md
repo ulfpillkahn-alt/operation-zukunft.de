@@ -1,5 +1,12 @@
 # Changelog operation-zukunft.de
 
+## 2026-12-27 – Flyer „Foresight-Agent“: neuer Preis
+
+Rollback: `git revert` des Commits „Flyer Foresight-Agent: ab 495 €, monatlich kündbar“.
+
+- „ab 495 € pro Monat, monatlich kündbar“ statt „ab 295 € pro Monat“ in `foresight-agent.html`, `index.html`, `llms.txt`
+  (Entscheidung von Prof, 27.12.2026).
+
 ## 2026-12-26 – Filmseiten besser verlinkt
 
 Rollback: `git revert` des Commits „Filmseiten besser verlinkt“.
