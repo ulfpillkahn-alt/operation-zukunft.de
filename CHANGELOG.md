@@ -1,5 +1,13 @@
 # Changelog operation-zukunft.de
 
+## 2026-12-28 – Flyer „Foresight-Agent“ zeigt auf foresight-agent.com
+
+Rollback: `git revert` des Commits „Flyer Foresight-Agent: Verweis auf foresight-agent.com“.
+
+- Startseite: Der Flyer verlinkt auf `https://foresight-agent.com/` statt auf `foresight-agent.html`.
+- `foresight-agent.html`: Der Knopf im Flyer nennt und öffnet `foresight-agent.com` statt der E-Mail-Adresse
+  (Kennung `flyer-website` statt `flyer-mail`). Auftrag Prof, 28.12.2026.
+
 ## 2026-12-27 – Flyer „Foresight-Agent“: neuer Preis
 
 Rollback: `git revert` des Commits „Flyer Foresight-Agent: ab 495 €, monatlich kündbar“.
