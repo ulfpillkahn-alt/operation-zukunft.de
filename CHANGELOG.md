@@ -1,5 +1,12 @@
 # Changelog operation-zukunft.de
 
+## 2026-12-28 – Flyer „Foresight-Agent“: Ergebnisse direkt im Agenten
+
+Rollback: `git revert` des Commits „Flyer Foresight-Agent: Ergebnisse direkt im Agenten“.
+
+- `foresight-agent.html`: „Alle Ergebnisse sehen Sie direkt in Ihrem Agenten.“ statt „Lieferung per E-Mail und PDF.“
+  Auftrag Prof, 28.12.2026.
+
 ## 2026-12-28 – Flyer „Foresight-Agent“ zeigt auf foresight-agent.com
 
 Rollback: `git revert` des Commits „Flyer Foresight-Agent: Verweis auf foresight-agent.com“.
